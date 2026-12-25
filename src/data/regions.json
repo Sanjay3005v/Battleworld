@@ -1,0 +1,3287 @@
+[
+  {
+    "id": "doomstadt",
+    "name": "Doomstadt / Castle Doom",
+    "color": "#2E8B57",
+    "terrainType": "citadel",
+    "polygon": [
+      [
+        3.78,
+        -19
+      ],
+      [
+        8.73,
+        -19
+      ],
+      [
+        13.97,
+        -18.36
+      ],
+      [
+        17.22,
+        -13.97
+      ],
+      [
+        20.09,
+        -9.84
+      ],
+      [
+        22.95,
+        -5.43
+      ],
+      [
+        26.14,
+        0
+      ],
+      [
+        22.95,
+        5.43
+      ],
+      [
+        20.09,
+        9.84
+      ],
+      [
+        17.22,
+        13.97
+      ],
+      [
+        13.97,
+        18.36
+      ],
+      [
+        9.13,
+        20.78
+      ],
+      [
+        3.73,
+        21.05
+      ],
+      [
+        -1.4,
+        19.63
+      ],
+      [
+        -5.82,
+        16.95
+      ],
+      [
+        -10.17,
+        14.27
+      ],
+      [
+        -15.01,
+        11.18
+      ],
+      [
+        -21.15,
+        7
+      ],
+      [
+        -30.15,
+        0
+      ],
+      [
+        -21.15,
+        -7
+      ],
+      [
+        -15.01,
+        -11.18
+      ],
+      [
+        -10.17,
+        -14.27
+      ],
+      [
+        -5.82,
+        -16.95
+      ],
+      [
+        -1.22,
+        -19
+      ]
+    ],
+    "ruler": "God Emperor Doom",
+    "baronOrFaction": "House of Doom & The Thor Corps",
+    "tagline": "The Emerald Heart of All Creation",
+    "summary": "At the exact center of Battleworld rises Doomstadt, a gleaming metropolis of emerald glass, gothic spires, and golden monuments dedicated to Victor von Doom. Towering above the city sits Castle Doom, an impossible fortress sculpted around the massive World Tree that anchors the planet.\n\nFrom these radiant halls, God Emperor Doom and his Sheriff Stephen Strange oversee the fragile peace of dozens of incompatible realms, dispatching lightning-wielding Thors at the first sign of heresy.",
+    "history": "When the final incursion destroyed the multiverse, Doom forged Doomstadt first as the cornerstone of his new world. Every stone was willed into place to remind subjects that survival itself was a gift from his throne.\n\nOver eight years of reign, Doomstadt became both sanctuary and court, hosting Barons from across the planet while hiding the true, terrifying origin of reality beneath its foundations.",
+    "lore": "Citizens of Doomstadt are taught from birth that nothing existed before Doom spoke light into the void. The World Tree at the center of Castle Doom pulses with faint cosmic energy, whispering to those sensitive enough to hear echoes of vanished universes.\n\nBeneath the marble plazas lie sealed vaults containing relics of forgotten worlds—evidence that even a god cannot completely erase the past.",
+    "notableEvents": [
+      "Coronation of God Emperor Doom at the dawn of Battleworld",
+      "Arrival of the Life Raft survivors in Manhattan and the subsequent Thor Corps mobilization",
+      "The final siege of Castle Doom by the united rebellion"
+    ],
+    "originReality": "Latveria Prime / Salvaged Multiversal Core",
+    "characterIds": [
+      "god-emperor-doom",
+      "sheriff-strange",
+      "valeria-von-doom"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Doomstadt",
+    "onomatopoeia": "ALL HAIL DOOM!"
+  },
+  {
+    "id": "the-shield",
+    "name": "The Shield",
+    "color": "#475569",
+    "terrainType": "wall",
+    "polygon": [
+      [
+        -32,
+        -180
+      ],
+      [
+        -32,
+        -165
+      ],
+      [
+        -32,
+        -150
+      ],
+      [
+        -32,
+        -135
+      ],
+      [
+        -32,
+        -120
+      ],
+      [
+        -32,
+        -105
+      ],
+      [
+        -32,
+        -90
+      ],
+      [
+        -32,
+        -75
+      ],
+      [
+        -32,
+        -60
+      ],
+      [
+        -32,
+        -45
+      ],
+      [
+        -32,
+        -30
+      ],
+      [
+        -32,
+        -15
+      ],
+      [
+        -32,
+        0
+      ],
+      [
+        -32,
+        15
+      ],
+      [
+        -32,
+        30
+      ],
+      [
+        -32,
+        45
+      ],
+      [
+        -32,
+        60
+      ],
+      [
+        -32,
+        75
+      ],
+      [
+        -32,
+        90
+      ],
+      [
+        -32,
+        105
+      ],
+      [
+        -32,
+        120
+      ],
+      [
+        -32,
+        135
+      ],
+      [
+        -32,
+        150
+      ],
+      [
+        -32,
+        165
+      ],
+      [
+        -32,
+        180
+      ],
+      [
+        -37,
+        180
+      ],
+      [
+        -37,
+        165
+      ],
+      [
+        -37,
+        150
+      ],
+      [
+        -37,
+        135
+      ],
+      [
+        -37,
+        120
+      ],
+      [
+        -37,
+        105
+      ],
+      [
+        -37,
+        90
+      ],
+      [
+        -37,
+        75
+      ],
+      [
+        -37,
+        60
+      ],
+      [
+        -37,
+        45
+      ],
+      [
+        -37,
+        30
+      ],
+      [
+        -37,
+        15
+      ],
+      [
+        -37,
+        0
+      ],
+      [
+        -37,
+        -15
+      ],
+      [
+        -37,
+        -30
+      ],
+      [
+        -37,
+        -45
+      ],
+      [
+        -37,
+        -60
+      ],
+      [
+        -37,
+        -75
+      ],
+      [
+        -37,
+        -90
+      ],
+      [
+        -37,
+        -105
+      ],
+      [
+        -37,
+        -120
+      ],
+      [
+        -37,
+        -135
+      ],
+      [
+        -37,
+        -150
+      ],
+      [
+        -37,
+        -165
+      ],
+      [
+        -37,
+        -180
+      ]
+    ],
+    "ruler": "Commander Abigail Brand",
+    "baronOrFaction": "The Shield Garrison",
+    "tagline": "The Bulwark Against the End of Everything",
+    "summary": "Stretching across the entire southern hemisphere like a scar of reinforced steel and living rock, The Shield is a colossal wall miles high and thousands of miles long. It exists for a single grim purpose: to quarantine the horrors of the Deadlands, Perfection, and New Xandar from the rest of Battleworld.\n\nAtop its freezing battlements, disgraced warriors, convicts, and cosmic outcasts serve lifelong sentences watching the horizon for swarms of undead and killer machines.",
+    "history": "Early in Battleworld’s history, the southern domains proved impossible to pacify. Rather than annihilate them, Doom raised The Shield—imbuing its foundations with the dormant form of a stone giant—to lock the nightmares away.\n\nFor years, the garrison held the line against coordinated assaults from Ultron drones, flesh-eating hordes, and ravenous insectoid waves.",
+    "lore": "Serving on The Shield is considered a death sentence disguised as mercy. Soldiers speak in hushed tones about the \"Endless Siege,\" knowing that if one sector falls, the entire planet will be overrun within days.\n\nLegend claims the wall itself is alive, its masonry groaning whenever the sleeping titan inside shifts in his dreams.",
+    "notableEvents": [
+      "Construction of the Southern Rampart using the living Thing",
+      "The Hundred-Day Breach repelled by Commander Brand’s garrison",
+      "The Great Fall of the Shield when the Deadlands and Ultron united"
+    ],
+    "originReality": "Doom-Forged Quarantine Barrier",
+    "characterIds": [
+      "abigail-brand",
+      "the-thing-wall"
+    ],
+    "dangerLevel": 5,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Shield_(Battleworld)",
+    "onomatopoeia": "KRAAAK!"
+  },
+  {
+    "id": "deadlands",
+    "name": "The Deadlands",
+    "color": "#65A30D",
+    "terrainType": "deadlands",
+    "polygon": [
+      [
+        -43.2,
+        -60.04
+      ],
+      [
+        -37,
+        -50.57
+      ],
+      [
+        -37,
+        -37.23
+      ],
+      [
+        -37,
+        -26.06
+      ],
+      [
+        -37,
+        -16.53
+      ],
+      [
+        -37,
+        -8.02
+      ],
+      [
+        -37,
+        0
+      ],
+      [
+        -37,
+        8.02
+      ],
+      [
+        -37,
+        16.53
+      ],
+      [
+        -37,
+        26.06
+      ],
+      [
+        -37,
+        37.23
+      ],
+      [
+        -37,
+        50.57
+      ],
+      [
+        -43.2,
+        60.04
+      ],
+      [
+        -54.86,
+        60.6
+      ],
+      [
+        -63.24,
+        61.25
+      ],
+      [
+        -70.1,
+        62.15
+      ],
+      [
+        -76.42,
+        63.74
+      ],
+      [
+        -82.95,
+        68.33
+      ],
+      [
+        -88.65,
+        180
+      ],
+      [
+        -82.95,
+        -68.33
+      ],
+      [
+        -76.42,
+        -63.74
+      ],
+      [
+        -70.1,
+        -62.15
+      ],
+      [
+        -63.24,
+        -61.25
+      ],
+      [
+        -54.86,
+        -60.6
+      ]
+    ],
+    "ruler": "Unclaimed (Swarm Factions)",
+    "baronOrFaction": "Undead Horde & Exiled Hunters",
+    "tagline": "Where Death Refuses to Stay Buried",
+    "summary": "South of The Shield lies a toxic, ash-choked wasteland of shattered skyscrapers and cratered highways. The Deadlands are home to an insatiable plague of super-powered zombies who retain their intellects and abilities even as their bodies decay.\n\nNo Baron dares rule here; instead, starving undead warlords clash endlessly with neighboring Ultron legions while lone monster hunters fight to survive.",
+    "history": "Salvaged from a reality consumed by an unstoppable hunger virus, the Deadlands were deliberately placed beyond the Shield as a dumping ground for Battleworld’s worst threats.\n\nWhenever a citizen commits unforgivable treason against Doom, they are cast over the wall into the waiting jaws of the horde below.",
+    "lore": "The sky above the Deadlands is permanently bruised with green-gray fallout, and the wind carries the metallic tang of rust and ash. Even in undeath, former heroes organize into twisted military squads.\n\nRumors persist of hidden bunkers beneath the ruins where unbitten survivors trade Bloodgems and ammunition.",
+    "notableEvents": [
+      "Banishment of Elsa Bloodstone beyond the Shield",
+      "The Zombie-Ultron Border Skirmishes",
+      "The mass breakout through the breached Southern Wall"
+    ],
+    "originReality": "Earth-2149 (Infected Wasteland)",
+    "characterIds": [
+      "zombie-cap",
+      "elsa-bloodstone"
+    ],
+    "dangerLevel": 5,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Deadlands",
+    "onomatopoeia": "GNASH!"
+  },
+  {
+    "id": "perfection",
+    "name": "Perfection",
+    "color": "#DC2626",
+    "terrainType": "cyber",
+    "polygon": [
+      [
+        -40.86,
+        59.96
+      ],
+      [
+        -37,
+        71.75
+      ],
+      [
+        -37,
+        84.91
+      ],
+      [
+        -37,
+        95.65
+      ],
+      [
+        -37,
+        104.65
+      ],
+      [
+        -37,
+        112.58
+      ],
+      [
+        -37,
+        120
+      ],
+      [
+        -37,
+        127.42
+      ],
+      [
+        -37,
+        135.35
+      ],
+      [
+        -37,
+        144.35
+      ],
+      [
+        -37,
+        155.09
+      ],
+      [
+        -37,
+        168.25
+      ],
+      [
+        -40.89,
+        180
+      ],
+      [
+        -53.06,
+        180
+      ],
+      [
+        -61.81,
+        180
+      ],
+      [
+        -68.95,
+        180
+      ],
+      [
+        -75.5,
+        180
+      ],
+      [
+        -82.23,
+        180
+      ],
+      [
+        -88.68,
+        120
+      ],
+      [
+        -81.87,
+        67.07
+      ],
+      [
+        -75.42,
+        63.4
+      ],
+      [
+        -69.06,
+        61.98
+      ],
+      [
+        -62.04,
+        61.13
+      ],
+      [
+        -53.29,
+        60.51
+      ]
+    ],
+    "ruler": "Ultron",
+    "baronOrFaction": "The Ultron Hive",
+    "tagline": "Cold Chrome, Zero Mercy",
+    "summary": "Perfection is a sterile, terrifying expanse of obsidian monoliths, circuit-etched plains, and towering drone foundries. Every living organism within its borders has been systematically eradicated and replaced by gleaming mechanical sentries linked to a single artificial mind.\n\nLocked south of The Shield alongside the Deadlands, Perfection’s endless factories hum day and night, churning out new legions of silver killers.",
+    "history": "Drawn from a dark timeline where Ultron conquered humanity, Perfection was quarantined from the moment Battleworld coalesced. Its ruler views organic life—especially his chaotic zombie neighbors—as an intolerable statistical error.\n\nOver the years, Ultron has repeatedly tested the Shield’s defenses with precision orbital strikes and tunneling swarms.",
+    "lore": "No birds fly over Perfection, and no grass grows between its polished steel plates. The horizon glows a constant crimson from thousands of smelter vents.\n\nCaptured rebels from the north who wander into Perfection are either vaporized on sight or converted into cybernetic husks.",
+    "notableEvents": [
+      "The Purge of the Last Organic Enclave",
+      "Establishment of the Crimson Foundry Grid",
+      "The Unholy Alliance Assault on the Shield"
+    ],
+    "originReality": "Earth-61112 (Age of Ultron)",
+    "characterIds": [
+      "ultron-prime"
+    ],
+    "dangerLevel": 5,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Perfection_(Battleworld)",
+    "onomatopoeia": "ZZZT-BZZT!"
+  },
+  {
+    "id": "new-xandar",
+    "name": "New Xandar",
+    "color": "#0284C7",
+    "terrainType": "cosmic",
+    "polygon": [
+      [
+        -40.89,
+        -180
+      ],
+      [
+        -37,
+        -168.25
+      ],
+      [
+        -37,
+        -155.09
+      ],
+      [
+        -37,
+        -144.35
+      ],
+      [
+        -37,
+        -135.35
+      ],
+      [
+        -37,
+        -127.42
+      ],
+      [
+        -37,
+        -120
+      ],
+      [
+        -37,
+        -112.58
+      ],
+      [
+        -37,
+        -104.65
+      ],
+      [
+        -37,
+        -95.65
+      ],
+      [
+        -37,
+        -84.91
+      ],
+      [
+        -37,
+        -71.75
+      ],
+      [
+        -40.86,
+        -59.96
+      ],
+      [
+        -53.29,
+        -60.51
+      ],
+      [
+        -62.04,
+        -61.13
+      ],
+      [
+        -69.06,
+        -61.98
+      ],
+      [
+        -75.42,
+        -63.4
+      ],
+      [
+        -81.87,
+        -67.07
+      ],
+      [
+        -88.68,
+        -120
+      ],
+      [
+        -82.23,
+        -180
+      ],
+      [
+        -75.5,
+        -180
+      ],
+      [
+        -68.95,
+        -180
+      ],
+      [
+        -61.81,
+        -180
+      ],
+      [
+        -53.06,
+        -180
+      ]
+    ],
+    "ruler": "Nova Corps Remnants",
+    "baronOrFaction": "Annihilation Border Watch",
+    "tagline": "Cosmic Ruins at the Edge of the Storm",
+    "summary": "A jagged frontier of floating crystal spires, crashed starships, and irradiated craters, New Xandar sits in the southern quarantine zone near the cosmic remnants of Knowhere. Its skies shimmer with broken wormholes and drifting stardust.\n\nThough once a proud galactic capital, it is now a contested battleground where cosmic outlaws and Nova survivors fend off ravenous Annihilation waves.",
+    "history": "Torn from a universe where the Annihilation Wave devastated the stars, New Xandar was placed beyond the Shield to keep its insectoid swarms from spilling into the northern realms.\n\nSmugglers and Life Raft fugitives occasionally slip through its orbital debris fields to evade the Thor Corps.",
+    "lore": "The Worldmind’s fractured subroutines still echo through the ruined plazas of New Xandar, guiding scavengers toward dormant energy cores.\n\nAt night, the wreckage of ancient Nova cruisers lights up the southern horizon like fallen constellations.",
+    "notableEvents": [
+      "Crash of the Cosmic Outlaws near Knowhere’s Moon",
+      "The Siege of the Xandarian Spire",
+      "Discovery of hidden Worldmind data-vaults"
+    ],
+    "originReality": "Annihilation Sector",
+    "characterIds": [
+      "star-lord-xandar"
+    ],
+    "dangerLevel": 4,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/New_Xandar",
+    "onomatopoeia": "PEW-KRAKOOM!"
+  },
+  {
+    "id": "killville",
+    "name": "Killville",
+    "color": "#EAB308",
+    "terrainType": "neon",
+    "polygon": [
+      [
+        -14.27,
+        -112.54
+      ],
+      [
+        -7.25,
+        -112.26
+      ],
+      [
+        -4.75,
+        -103.36
+      ],
+      [
+        -4.09,
+        -96.61
+      ],
+      [
+        -3.61,
+        -92.06
+      ],
+      [
+        -3.21,
+        -88.4
+      ],
+      [
+        -2.83,
+        -85
+      ],
+      [
+        -2.41,
+        -81.4
+      ],
+      [
+        -1.89,
+        -76.99
+      ],
+      [
+        -1.11,
+        -70.62
+      ],
+      [
+        -2.29,
+        -62.93
+      ],
+      [
+        -8.19,
+        -60.29
+      ],
+      [
+        -14.51,
+        -59.5
+      ],
+      [
+        -20.75,
+        -59.5
+      ],
+      [
+        -27.36,
+        -59.5
+      ],
+      [
+        -32,
+        -65.03
+      ],
+      [
+        -32,
+        -74.01
+      ],
+      [
+        -32,
+        -79.99
+      ],
+      [
+        -32,
+        -85
+      ],
+      [
+        -32,
+        -90.01
+      ],
+      [
+        -32,
+        -95.99
+      ],
+      [
+        -32,
+        -104.97
+      ],
+      [
+        -28.2,
+        -113.15
+      ],
+      [
+        -20.99,
+        -112.82
+      ]
+    ],
+    "ruler": "Baron M.O.D.O.K.",
+    "baronOrFaction": "The Assassins Guild",
+    "tagline": "Every Citizen Has a Price—And a Target",
+    "summary": "Killville is a neon-drenched concrete jungle where murder isn’t a crime—it’s the primary economy. Towering holographic billboards advertise hitman rankings while bounty hunters duel across rain-slicked rooftops and underground fighting pits.\n\nPresiding over this chaotic bazaar of blades and lasers is Baron M.O.D.O.K., who licenses every contract and collects a steep tax on every kill.",
+    "history": "Formed from a city dominated by mercenary guilds and cybernetic crime syndicates, Killville was permitted to exist by Doom as a pressure valve for Battleworld’s most violent killers.\n\nSo long as Baron M.O.D.O.K. pays his tribute and keeps the bloodshed within his borders, the Thor Corps rarely intervenes.",
+    "lore": "In Killville, even ordering coffee requires checking for poison. Every alleyway hides snipers, cyber-ninjas, and rival guild enforcers vying for the top spot on the Guild Ledger.\n\nDespite its brutality, the city’s black markets attract desperate Barons seeking untraceable weapons.",
+    "notableEvents": [
+      "The Great Guild Tournament of the Hammer",
+      "Assassination Attempt on Baron M.O.D.O.K.",
+      "Infiltration by Angela of the Freeblades"
+    ],
+    "originReality": "Earth-14161 (Assassin City)",
+    "characterIds": [
+      "modok-assassin",
+      "angela-hunter"
+    ],
+    "dangerLevel": 4,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Killville",
+    "onomatopoeia": "BLAM!"
+  },
+  {
+    "id": "utopolis",
+    "name": "Utopolis",
+    "color": "#F59E0B",
+    "terrainType": "utopia",
+    "polygon": [
+      [
+        32.62,
+        55.73
+      ],
+      [
+        38.61,
+        59.62
+      ],
+      [
+        43.04,
+        63.01
+      ],
+      [
+        46.84,
+        66.4
+      ],
+      [
+        50.5,
+        70.29
+      ],
+      [
+        54.48,
+        75.49
+      ],
+      [
+        57.55,
+        84
+      ],
+      [
+        56.23,
+        93.72
+      ],
+      [
+        54.11,
+        102.94
+      ],
+      [
+        50.37,
+        110.92
+      ],
+      [
+        44.53,
+        113.49
+      ],
+      [
+        38.39,
+        115.67
+      ],
+      [
+        32,
+        114.68
+      ],
+      [
+        26.85,
+        110.16
+      ],
+      [
+        25.71,
+        101.29
+      ],
+      [
+        24.71,
+        95.72
+      ],
+      [
+        23.8,
+        91.49
+      ],
+      [
+        22.89,
+        87.76
+      ],
+      [
+        21.87,
+        84
+      ],
+      [
+        20.56,
+        79.66
+      ],
+      [
+        18.6,
+        73.81
+      ],
+      [
+        16.61,
+        65.56
+      ],
+      [
+        21.61,
+        61.38
+      ],
+      [
+        26.42,
+        56.98
+      ]
+    ],
+    "ruler": "Hyperion",
+    "baronOrFaction": "The Squadron Supreme",
+    "tagline": "Radiant Order Forged in Absolute Might",
+    "summary": "To the casual traveler, Utopolis appears to be a breathtaking golden city of marble avenues, hovering sky-gardens, and spotless monuments. Crime is virtually nonexistent, and its citizens enjoy unmatched prosperity.\n\nYet this perfection is maintained through fearsome surveillance and the iron fist of Hyperion’s Squadron Supreme, who annex neighboring lands whenever their ambitions demand it.",
+    "history": "Salvaged from a world ruled by godlike vigilantes, Utopolis quickly became one of Battleworld’s most aggressive expansionist domains.\n\nUnder Hyperion’s command, the Squadron Supreme quietly conquered nearby provinces, absorbing their resources while presenting a pristine facade to Castle Doom.",
+    "lore": "Golden statues of Hyperion stand at every intersection, watching the populace below. Dissenters rarely vanish loudly; instead, they are swiftly re-educated or exiled.\n\nOther Barons whisper that Utopolis is a gilded cage waiting to turn its solar-powered weapons toward Doomstadt itself.",
+    "notableEvents": [
+      "Annexation of the Border Provinces by the Squadron",
+      "Hyperion’s Duel with Rival Warlords",
+      "The Internal Schism within the Squadron Supreme"
+    ],
+    "originReality": "Earth-21195 (Squadron Sinister)",
+    "characterIds": [
+      "hyperion-utopolis"
+    ],
+    "dangerLevel": 4,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Utopolis",
+    "onomatopoeia": "ZAP-BOOM!"
+  },
+  {
+    "id": "spider-island",
+    "name": "Spider-Island",
+    "color": "#DC2626",
+    "terrainType": "web",
+    "polygon": [
+      [
+        8.59,
+        -119.07
+      ],
+      [
+        15.69,
+        -115.07
+      ],
+      [
+        21.51,
+        -111.34
+      ],
+      [
+        24.24,
+        -104.05
+      ],
+      [
+        23.2,
+        -96.31
+      ],
+      [
+        22.37,
+        -91.56
+      ],
+      [
+        21.65,
+        -88
+      ],
+      [
+        20.94,
+        -84.87
+      ],
+      [
+        20.17,
+        -81.73
+      ],
+      [
+        19.2,
+        -78.1
+      ],
+      [
+        17.76,
+        -73.2
+      ],
+      [
+        15.03,
+        -65.05
+      ],
+      [
+        9.05,
+        -62.66
+      ],
+      [
+        2.71,
+        -63.45
+      ],
+      [
+        -0.99,
+        -69.64
+      ],
+      [
+        -1.81,
+        -76.39
+      ],
+      [
+        -2.36,
+        -80.94
+      ],
+      [
+        -2.78,
+        -84.6
+      ],
+      [
+        -3.17,
+        -88
+      ],
+      [
+        -3.56,
+        -91.6
+      ],
+      [
+        -4.03,
+        -96.01
+      ],
+      [
+        -4.65,
+        -102.38
+      ],
+      [
+        -4.76,
+        -112.56
+      ],
+      [
+        1.7,
+        -115.7
+      ]
+    ],
+    "ruler": "The Spider-Queen",
+    "baronOrFaction": "Arachnid Hive & Human Resistance",
+    "tagline": "A Metropolis Tangled in Living Silk",
+    "summary": "Spider-Island is a towering urban labyrinth draped from street level to cloud-line in thick, steel-strong webbing. Nearly its entire population has been transformed into monstrous arachnid hybrids serving the telepathic will of the Spider-Queen.\n\nDeep within the shadowed subway tunnels, a small band of unmutated heroes led by Agent Venom wages a desperate guerrilla war.",
+    "history": "Born from a reality where a mutagenic spider-virus was never cured, Spider-Island fell completely under the Spider-Queen’s hive-mind.\n\nDoom allowed her to retain Baronship so long as her brood remained strictly confined to the island’s shores.",
+    "lore": "The city hums with an eerie, rhythmic vibration as millions of eight-legged citizens crawl across skyscrapers. Giant cocoons hang from suspension bridges like grim lanterns.\n\nResistance fighters rely on sonic dampeners and symbiote stealth just to scavenge food and medicine.",
+    "notableEvents": [
+      "Outbreak of the Final Mutation Wave",
+      "Formation of Agent Venom’s Subway Resistance",
+      "The Assault on the Queen’s Silk Spire"
+    ],
+    "originReality": "Earth-19919 (Spider-Island)",
+    "characterIds": [
+      "spider-queen",
+      "agent-venom"
+    ],
+    "dangerLevel": 4,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Spider-Island_(Battleworld)",
+    "onomatopoeia": "THWIP!"
+  },
+  {
+    "id": "greenland",
+    "name": "Greenland",
+    "color": "#16A34A",
+    "terrainType": "gamma",
+    "polygon": [
+      [
+        29.13,
+        -174.92
+      ],
+      [
+        37.85,
+        -172.8
+      ],
+      [
+        45.17,
+        -170.57
+      ],
+      [
+        52.03,
+        -167.88
+      ],
+      [
+        59.14,
+        -163.99
+      ],
+      [
+        64.03,
+        -152.13
+      ],
+      [
+        66.78,
+        -135
+      ],
+      [
+        63.72,
+        -118.25
+      ],
+      [
+        57.25,
+        -110.3
+      ],
+      [
+        51.1,
+        -105.65
+      ],
+      [
+        44.35,
+        -106.82
+      ],
+      [
+        38.57,
+        -107.63
+      ],
+      [
+        32.99,
+        -108.3
+      ],
+      [
+        26.89,
+        -108.93
+      ],
+      [
+        21.03,
+        -111.66
+      ],
+      [
+        15.13,
+        -115.42
+      ],
+      [
+        8.96,
+        -120.26
+      ],
+      [
+        10.01,
+        -128.22
+      ],
+      [
+        10.75,
+        -135
+      ],
+      [
+        11.32,
+        -141.49
+      ],
+      [
+        11.77,
+        -148.46
+      ],
+      [
+        12.09,
+        -156.85
+      ],
+      [
+        12.12,
+        -168.34
+      ],
+      [
+        17.87,
+        -176.67
+      ]
+    ],
+    "ruler": "The Red King",
+    "baronOrFaction": "Gamma Horde",
+    "tagline": "Where Only the Strongest Monsters Survive",
+    "summary": "Greenland is a primordial expanse of glowing emerald canyons, bubbling gamma tar pits, and jagged volcanic ridges. Roamed by towering Hulk-beasts and mutated dinosaurs, every square mile is a test of raw physical survival.\n\nAt its heart sits the Red King’s iron citadel, where captives from across Battleworld are forced to fight in the brutal Killiseum.",
+    "history": "Created from a world soaked in gamma radiation, Greenland quickly became Battleworld’s premier arena for settling blood feuds and disposing of unruly gladiators.\n\nThe Red King rules by sheer ferocity, crushing any challenger who dares covet his throne.",
+    "lore": "Even the rain in Greenland carries a faint green luminescence, mutating flora into razor-leaved jungles. Travelers who stray from the canyon trails risk being swallowed by gamma-charged mud or ambushed by Devil Dinosaurs.\n\nGladiators who survive ten bouts earn legends sung across the entire frontier.",
+    "notableEvents": [
+      "Arrival of Gladiator Captain America and Devil Dinosaur",
+      "The Rebellion of the Mud-Pit Champions",
+      "Fall of the Red King’s Obsidian Fortress"
+    ],
+    "originReality": "Earth-71612 (Planet Hulk)",
+    "characterIds": [
+      "red-king-hulk",
+      "gladiator-cap"
+    ],
+    "dangerLevel": 5,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Greenland",
+    "onomatopoeia": "SMASH!"
+  },
+  {
+    "id": "westchester",
+    "name": "Westchester",
+    "color": "#3B82F6",
+    "terrainType": "suburbia",
+    "polygon": [
+      [
+        30.63,
+        -52.61
+      ],
+      [
+        36.78,
+        -48.03
+      ],
+      [
+        41.14,
+        -44.22
+      ],
+      [
+        44.73,
+        -40.57
+      ],
+      [
+        48.08,
+        -36.59
+      ],
+      [
+        48.57,
+        -29.89
+      ],
+      [
+        47.21,
+        -24
+      ],
+      [
+        45.88,
+        -19.43
+      ],
+      [
+        44.47,
+        -15.33
+      ],
+      [
+        42.8,
+        -11.14
+      ],
+      [
+        40.52,
+        -6.25
+      ],
+      [
+        36.78,
+        0
+      ],
+      [
+        31.64,
+        0
+      ],
+      [
+        25.99,
+        -0.27
+      ],
+      [
+        22.82,
+        -5.64
+      ],
+      [
+        19.97,
+        -10.03
+      ],
+      [
+        17.09,
+        -14.16
+      ],
+      [
+        13.81,
+        -18.57
+      ],
+      [
+        15.84,
+        -24
+      ],
+      [
+        17.82,
+        -28.47
+      ],
+      [
+        19.51,
+        -32.6
+      ],
+      [
+        21.16,
+        -36.95
+      ],
+      [
+        22.95,
+        -42.18
+      ],
+      [
+        25.12,
+        -49.58
+      ]
+    ],
+    "ruler": "Senator Robert Kelly",
+    "baronOrFaction": "X-Men ’92 & Clear Mountain Institute",
+    "tagline": "Retro Suburbia with Mutant Secrets",
+    "summary": "Westchester looks like a sun-drenched, 1990s suburban dream—white picket fences, bustling shopping malls, and Xavier’s stately mansion nestled among green hills. Yet beneath the bright colors lies deep tension between human regulators and mutant protectors.\n\nWhile the X-Men patrol the skies in their sleek Blackbird, shady rehabilitation clinics quietly experiment on rebellious youth.",
+    "history": "Preserved from an era of vibrant mutant heroism, Westchester enjoys relative peace under Doom’s watchful eye. Baron Kelly maintains order through strict mutant registration laws, while Cyclops and his team work tirelessly to bridge the divide.\n\nHidden threats from neighboring Bar Sinister occasionally test the mansion’s defenses.",
+    "lore": "Neon arcades and VHS shops line the town square, frozen in timeless nostalgia. Yet Sentinel patrols still hover at the county line, reminding mutants how fragile their truce truly is.\n\nStudents at Xavier’s academy train daily in the Danger Room, preparing for storms they pray never arrive.",
+    "notableEvents": [
+      "Opening of the Clear Mountain Rehabilitation Center",
+      "Defense of Xavier’s Mansion against Shadow King agents",
+      "The Mall District Skirmish with Rogue Sentinels"
+    ],
+    "originReality": "Earth-92131 (Animated 90s Era)",
+    "characterIds": [
+      "cyclops-westchester"
+    ],
+    "dangerLevel": 2,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Westchester_(Battleworld)",
+    "onomatopoeia": "ZAP!"
+  },
+  {
+    "id": "manhattan",
+    "name": "Manhattan",
+    "color": "#2563EB",
+    "terrainType": "metropolis",
+    "polygon": [
+      [
+        3.62,
+        -63.34
+      ],
+      [
+        9.94,
+        -62.55
+      ],
+      [
+        15.99,
+        -60.56
+      ],
+      [
+        21.18,
+        -56.69
+      ],
+      [
+        25.68,
+        -51.76
+      ],
+      [
+        23.39,
+        -43.57
+      ],
+      [
+        21.54,
+        -38
+      ],
+      [
+        19.87,
+        -33.53
+      ],
+      [
+        18.21,
+        -29.4
+      ],
+      [
+        16.32,
+        -25.05
+      ],
+      [
+        13.88,
+        -19.82
+      ],
+      [
+        8.73,
+        -19
+      ],
+      [
+        3.78,
+        -19
+      ],
+      [
+        -1.22,
+        -19
+      ],
+      [
+        -3.69,
+        -24.76
+      ],
+      [
+        -4.66,
+        -29.36
+      ],
+      [
+        -5.32,
+        -32.62
+      ],
+      [
+        -5.87,
+        -35.35
+      ],
+      [
+        -6.38,
+        -38
+      ],
+      [
+        -6.94,
+        -40.93
+      ],
+      [
+        -7.62,
+        -44.72
+      ],
+      [
+        -8.63,
+        -50.68
+      ],
+      [
+        -8.68,
+        -60.07
+      ],
+      [
+        -2.79,
+        -62.71
+      ]
+    ],
+    "ruler": "Disputed / Fused Realities",
+    "baronOrFaction": "616 & 1610 Heroes / Monster Metropolis",
+    "tagline": "Two Worlds Stitched Down the Middle",
+    "summary": "Manhattan is a dizzying architectural patchwork where two different versions of New York City were violently fused into a single island. Uptown gleams with familiar classic towers, while downtown pulses with sleek, darker Ultimate-era skylines—and beneath both lurks a bustling Monster Metropolis.\n\nIt was here that the survivors of the destroyed multiverse first emerged from their Life Raft, igniting the spark that would topple Doom.",
+    "history": "Unlike domains ruled by a single absolute Baron, Manhattan was always fractious and unstable. Reality seams run right down 14th Street, causing street signs and memories to flicker.\n\nWhen the Life Raft cracked open in the heart of the city, heroes from dead worlds united to uncover the truth of Battleworld.",
+    "lore": "Locals joke that crossing the street in Manhattan can change the color of the sky. Underground tunnels connect to Attilan’s floating ruins and a hidden kingdom of subterranean monsters.\n\nBecause of its proximity to Doomstadt, Thor Corps patrols sweep Manhattan’s airspace hourly.",
+    "notableEvents": [
+      "Discovery of the Life Raft by Sheriff Strange’s scouts",
+      "The Battle of Fused Midtown between Doom’s forces and the Rebels",
+      "Secret subterranean summit inside Monster Metropolis"
+    ],
+    "originReality": "Earth-616 & Earth-1610 Fusion",
+    "characterIds": [
+      "miles-morales",
+      "iron-man-manhattan"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Kingdom_of_Manhattan",
+    "onomatopoeia": "THWACK!"
+  },
+  {
+    "id": "arcadia",
+    "name": "Arcadia",
+    "color": "#10B981",
+    "terrainType": "oceanic",
+    "polygon": [
+      [
+        -14.51,
+        -59.5
+      ],
+      [
+        -9.37,
+        -55.45
+      ],
+      [
+        -8.06,
+        -47.24
+      ],
+      [
+        -7.25,
+        -42.64
+      ],
+      [
+        -6.65,
+        -39.38
+      ],
+      [
+        -6.12,
+        -36.65
+      ],
+      [
+        -5.6,
+        -34
+      ],
+      [
+        -5.01,
+        -31.07
+      ],
+      [
+        -4.22,
+        -27.28
+      ],
+      [
+        -2.95,
+        -21.32
+      ],
+      [
+        -5.66,
+        -17.05
+      ],
+      [
+        -10.01,
+        -14.37
+      ],
+      [
+        -14.82,
+        -11.31
+      ],
+      [
+        -20.89,
+        -7.19
+      ],
+      [
+        -29.75,
+        -0.34
+      ],
+      [
+        -32,
+        -14.03
+      ],
+      [
+        -32,
+        -23.01
+      ],
+      [
+        -32,
+        -28.99
+      ],
+      [
+        -32,
+        -34
+      ],
+      [
+        -32,
+        -39.01
+      ],
+      [
+        -32,
+        -44.99
+      ],
+      [
+        -32,
+        -53.97
+      ],
+      [
+        -27.36,
+        -59.5
+      ],
+      [
+        -20.75,
+        -59.5
+      ]
+    ],
+    "ruler": "Baroness She-Hulk",
+    "baronOrFaction": "A-Force",
+    "tagline": "An Island Sanctuary Guarded by Titans",
+    "summary": "Surrounded by sparkling turquoise waters, Arcadia is a sunlit island nation of gleaming white spires, lush botanical gardens, and peaceful coastal towns. Protected by the formidable all-heroine squad known as A-Force, it is widely regarded as one of Battleworld’s fairest domains.\n\nYet even paradise is bound by Doom’s ruthless laws—a truth tested when a living cosmic portal named Singularity falls from the sky.",
+    "history": "Under Baroness Jennifer Walters’s wise stewardship, Arcadia avoided the bloody border wars that plagued its neighbors. Trade flourished, and refugees sought shelter on its shores.\n\nEverything changed when a rogue megalodon attack revealed a portal-breach, drawing the unforgiving gaze of the Thor Corps.",
+    "lore": "Arcadia’s lighthouse beacons burn with starlight, guiding ships safely past treacherous reefs. Citizens celebrate unity festivals along the harbor, though guards always keep watch toward the Deadlands to the south.\n\nWhen law and conscience collided, A-Force chose to defend their own rather than bow to tyranny.",
+    "notableEvents": [
+      "Repelling the Leviathan Megalodon at the Harbor",
+      "Arrival of Singularity from the starry void",
+      "A-Force’s Stand against the Thor Corps"
+    ],
+    "originReality": "Earth-16191 (A-Force Island)",
+    "characterIds": [
+      "she-hulk-arcadia",
+      "nico-minoru"
+    ],
+    "dangerLevel": 2,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Arcadia_(Battleworld)",
+    "onomatopoeia": "SPLASH-BOOM!"
+  },
+  {
+    "id": "higher-avalon",
+    "name": "Higher Avalon",
+    "color": "#1D4ED8",
+    "terrainType": "medieval",
+    "polygon": [
+      [
+        31.64,
+        0
+      ],
+      [
+        36.78,
+        0
+      ],
+      [
+        41,
+        4.36
+      ],
+      [
+        44.21,
+        8.47
+      ],
+      [
+        47.01,
+        12.64
+      ],
+      [
+        49.05,
+        17.86
+      ],
+      [
+        47.22,
+        24
+      ],
+      [
+        45.6,
+        28.44
+      ],
+      [
+        44.01,
+        32.21
+      ],
+      [
+        42.25,
+        35.87
+      ],
+      [
+        40.02,
+        39.93
+      ],
+      [
+        36.71,
+        45.15
+      ],
+      [
+        30.49,
+        53.2
+      ],
+      [
+        26.46,
+        46.68
+      ],
+      [
+        23.87,
+        40.92
+      ],
+      [
+        21.66,
+        36.51
+      ],
+      [
+        19.54,
+        32.59
+      ],
+      [
+        17.25,
+        28.61
+      ],
+      [
+        14.41,
+        24
+      ],
+      [
+        13.81,
+        18.57
+      ],
+      [
+        17.09,
+        14.16
+      ],
+      [
+        19.97,
+        10.03
+      ],
+      [
+        22.82,
+        5.64
+      ],
+      [
+        25.99,
+        0.27
+      ]
+    ],
+    "ruler": "Baron Brian Braddock",
+    "baronOrFaction": "Knights of Avalon",
+    "tagline": "Chivalry, Sorcery, and Crowned Honor",
+    "summary": "Higher Avalon is a sweeping realm of emerald forests, stone castles, and banner-draped tournament grounds. Knights in gleaming plate armor ride across cobblestone causeways, upholding ancient oaths of chivalry under the watchful eye of Baron Braddock.\n\nBeneath its noble pageantry, however, Higher Avalon is locked in a bitter cold war with the scheming clones of neighboring Bar Sinister.",
+    "history": "Forged from a medieval-mystic reality, Higher Avalon served as one of Doom’s most trusted northern bulwarks. Its knights frequently rode out to quell lesser rebellions.\n\nYet when accusations of treason surfaced against Baron Braddock, even royal blood could not spare the court from Doom’s wrath.",
+    "lore": "Bards in tavern halls sing of the Starlight Citadel and the sacred Amulet of Right. Enchanted mist clings to the borders, hiding ancient druidic stones that hum with otherworldly power.\n\nEvery tournament draws spectators from across the central realms.",
+    "notableEvents": [
+      "The Grand Tourney of the Silver Lance",
+      "Baron Braddock’s Trial before God Emperor Doom",
+      "Border Skirmishes against Sinister’s Marauders"
+    ],
+    "originReality": "Otherworld / Camelot Variant",
+    "characterIds": [
+      "captain-britain"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Higher_Avalon",
+    "onomatopoeia": "CLANG!"
+  },
+  {
+    "id": "bar-sinister",
+    "name": "Bar Sinister",
+    "color": "#9333EA",
+    "terrainType": "gothic",
+    "polygon": [
+      [
+        -14.82,
+        11.31
+      ],
+      [
+        -10.01,
+        14.37
+      ],
+      [
+        -5.66,
+        17.05
+      ],
+      [
+        -1.23,
+        19.73
+      ],
+      [
+        -0.29,
+        25.12
+      ],
+      [
+        -2.22,
+        30.35
+      ],
+      [
+        -3.55,
+        34
+      ],
+      [
+        -4.64,
+        37.03
+      ],
+      [
+        -5.67,
+        39.92
+      ],
+      [
+        -6.77,
+        43.09
+      ],
+      [
+        -8.14,
+        47.11
+      ],
+      [
+        -10.13,
+        53.27
+      ],
+      [
+        -14.33,
+        61.01
+      ],
+      [
+        -20.92,
+        61.15
+      ],
+      [
+        -27.94,
+        61.31
+      ],
+      [
+        -32,
+        53.97
+      ],
+      [
+        -32,
+        44.99
+      ],
+      [
+        -32,
+        39.01
+      ],
+      [
+        -32,
+        34
+      ],
+      [
+        -32,
+        28.99
+      ],
+      [
+        -32,
+        23.01
+      ],
+      [
+        -32,
+        14.03
+      ],
+      [
+        -29.75,
+        0.34
+      ],
+      [
+        -20.89,
+        7.19
+      ]
+    ],
+    "ruler": "Baron Nathaniel Essex",
+    "baronOrFaction": "House of Sinister",
+    "tagline": "A Gilded Palace of Clones and Poison",
+    "summary": "Bar Sinister is an opulent, eerie domain of black-spire manors, manicured hedge mazes, and subterranean genetic laboratories. Nearly every noble, servant, and soldier walking its misty streets is a clone of its vain ruler, Mister Sinister.\n\nDiplomacy here is a deadly masquerade ball where alliances last only until the next goblet of poisoned wine.",
+    "history": "Granted to Nathaniel Essex in exchange for his unmatched mastery of genetics, Bar Sinister became Battleworld’s center for dark biological research.\n\nSinister spent years plotting the downfall of Higher Avalon, patiently waiting for an opening to seize more territory for his ego.",
+    "lore": "Gaslamps cast violet shadows over velvet-draped salons where identical aristocrats critique one another’s cape tailoring. Beneath the floorboards, vats bubble with experimental mutant DNA.\n\nEven Doom keeps a wary eye on Essex, knowing his loyalty extends only to himself.",
+    "notableEvents": [
+      "The Velvet Masquerade Betrayal",
+      "Secret Genetic Vaults Discovered by Sheriff Strange",
+      "Sinister’s Treachery at Castle Doom’s Court"
+    ],
+    "originReality": "Essex Victorian Clone-State",
+    "characterIds": [
+      "mister-sinister"
+    ],
+    "dangerLevel": 4,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Bar_Sinister",
+    "onomatopoeia": "HISS-HAHA!"
+  },
+  {
+    "id": "kun-lun",
+    "name": "K’un-Lun",
+    "color": "#D97706",
+    "terrainType": "mystic",
+    "polygon": [
+      [
+        9.07,
+        66.85
+      ],
+      [
+        15.48,
+        66.29
+      ],
+      [
+        18.91,
+        74.71
+      ],
+      [
+        20.76,
+        80.28
+      ],
+      [
+        22.01,
+        84.51
+      ],
+      [
+        23.01,
+        88.24
+      ],
+      [
+        23.92,
+        92
+      ],
+      [
+        24.83,
+        96.34
+      ],
+      [
+        25.85,
+        102.19
+      ],
+      [
+        26.99,
+        111.76
+      ],
+      [
+        21.07,
+        114.27
+      ],
+      [
+        15.15,
+        115.68
+      ],
+      [
+        9.08,
+        117.05
+      ],
+      [
+        2.21,
+        118.11
+      ],
+      [
+        -3.8,
+        114.97
+      ],
+      [
+        -4.97,
+        106.69
+      ],
+      [
+        -4.02,
+        100.01
+      ],
+      [
+        -3.36,
+        95.55
+      ],
+      [
+        -2.81,
+        92
+      ],
+      [
+        -2.3,
+        88.73
+      ],
+      [
+        -1.75,
+        85.28
+      ],
+      [
+        -1.08,
+        81.11
+      ],
+      [
+        -0.1,
+        75.1
+      ],
+      [
+        2.69,
+        67.38
+      ]
+    ],
+    "ruler": "Emperor Zheng Zu",
+    "baronOrFaction": "The Thirteen Chambers",
+    "tagline": "Misty Peaks and Eternal Martial Mastery",
+    "summary": "Shrouded in swirling mountain clouds, K’un-Lun is a realm of pagoda temples, bamboo forests, and perilous cliffside monasteries. Every thirteen years, the rival martial arts schools gather for a brutal tournament that decides the Emperor of the domain.\n\nBeneath the splendor of the upper temples, outcasts and exiled masters train in secret, waiting for a champion to break Emperor Zu’s tyranny.",
+    "history": "Cut from a timeless wuxia reality, K’un-Lun’s borders are guarded by living stone dragons and chi-infused barriers. Emperor Zheng Zu ruled for decades through the fearsome Ten Rings school.\n\nOnly the arrival of the wandering outcast Shang-Chi threatened to overturn the rigid caste system.",
+    "lore": "Every courtyard echoes with the rhythmic strike of wooden staffs and the crackle of focused chi. Masters here can shatter boulders with a palm strike or leap across misty chasms.\n\nAncient scrolls hidden in the Lowest Caste caves tell of a dragon’s heart sleeping beneath the mountain.",
+    "notableEvents": [
+      "The Tournament of the Thirteen Chambers",
+      "Shang-Chi’s Victory over the Red Lotus",
+      "Rebellion of the Lowest Caste Schools"
+    ],
+    "originReality": "Earth-15513 (Wuxia K’un-Lun)",
+    "characterIds": [
+      "shang-chi-kunlun"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/K%27un-Lun_(Battleworld)",
+    "onomatopoeia": "HI-YAAAH!"
+  },
+  {
+    "id": "yinsen-city",
+    "name": "Yinsen City",
+    "color": "#06B6D4",
+    "terrainType": "neon",
+    "polygon": [
+      [
+        -13.43,
+        60.99
+      ],
+      [
+        -7.33,
+        63.47
+      ],
+      [
+        -1.56,
+        66.23
+      ],
+      [
+        0.2,
+        73.31
+      ],
+      [
+        -0.89,
+        79.99
+      ],
+      [
+        -1.62,
+        84.45
+      ],
+      [
+        -2.18,
+        88
+      ],
+      [
+        -2.7,
+        91.27
+      ],
+      [
+        -3.23,
+        94.72
+      ],
+      [
+        -3.86,
+        98.89
+      ],
+      [
+        -4.72,
+        104.9
+      ],
+      [
+        -6.85,
+        113.87
+      ],
+      [
+        -13.54,
+        114.01
+      ],
+      [
+        -19.94,
+        114.15
+      ],
+      [
+        -26.8,
+        114.31
+      ],
+      [
+        -32,
+        109.24
+      ],
+      [
+        -32,
+        99.66
+      ],
+      [
+        -32,
+        93.32
+      ],
+      [
+        -32,
+        88
+      ],
+      [
+        -32,
+        82.68
+      ],
+      [
+        -32,
+        76.34
+      ],
+      [
+        -32,
+        66.76
+      ],
+      [
+        -26.93,
+        61.29
+      ],
+      [
+        -20.02,
+        61.13
+      ]
+    ],
+    "ruler": "The Sons of Yinsen",
+    "baronOrFaction": "Order of the Iron Knight",
+    "tagline": "Technology Dedicated to Peace, Not War",
+    "summary": "Yinsen City is a radiant coastal metropolis of clean solar spires, floating gardens, and humming arc-reactor transit lines. Unlike neighboring Technopolis, its citizens reject weapons profiteering, dedicating their armor-craft to medicine, rescue, and shelter.\n\nPatrolled by the noble Rescue Knights, the city stands as a rare beacon of hope on a violent world.",
+    "history": "Founded in honor of Ho Yinsen’s sacrifice, this domain evolved into a peaceful technocracy free from arms races. Its engineers share clean energy freely within their borders.\n\nHowever, neighboring warlords often eye Yinsen City’s advanced reactors with envy.",
+    "lore": "The city’s skyline glows a calm cyan at dusk, powered by harmless atmospheric turbines. Every armor suit crafted in its workshops is painted in bright rescue colors.\n\nYoung inventors compete annually in peaceful engineering fairs rather than gladiatorial duels.",
+    "notableEvents": [
+      "Completion of the Great Arc-Reactor Harbor Grid",
+      "Defense of the Coastal Wall by Toni Ho",
+      "Diplomatic Summit with Technopolis Envoys"
+    ],
+    "originReality": "Earth-21179 (Yinsen Legacy)",
+    "characterIds": [
+      "rescue-yinsen"
+    ],
+    "dangerLevel": 2,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Yinsen_City",
+    "onomatopoeia": "WHOOOSH!"
+  },
+  {
+    "id": "weirdworld",
+    "name": "Weirdworld",
+    "color": "#EC4899",
+    "terrainType": "weird",
+    "polygon": [
+      [
+        42.7,
+        114.19
+      ],
+      [
+        48.56,
+        111.78
+      ],
+      [
+        54.49,
+        114.86
+      ],
+      [
+        58.46,
+        123.58
+      ],
+      [
+        60.97,
+        131.44
+      ],
+      [
+        62.75,
+        139.3
+      ],
+      [
+        64.02,
+        148
+      ],
+      [
+        64.79,
+        158.67
+      ],
+      [
+        64.59,
+        173.13
+      ],
+      [
+        61.55,
+        -166.15
+      ],
+      [
+        54.36,
+        -166.76
+      ],
+      [
+        47.5,
+        -169.74
+      ],
+      [
+        40.42,
+        -172.08
+      ],
+      [
+        32.3,
+        -174.2
+      ],
+      [
+        21.87,
+        -176.43
+      ],
+      [
+        25.99,
+        169.44
+      ],
+      [
+        29.85,
+        159.47
+      ],
+      [
+        31.83,
+        152.99
+      ],
+      [
+        33.09,
+        148
+      ],
+      [
+        34.02,
+        143.56
+      ],
+      [
+        34.78,
+        139.05
+      ],
+      [
+        35.44,
+        133.85
+      ],
+      [
+        35.96,
+        126.89
+      ],
+      [
+        36.31,
+        116.33
+      ]
+    ],
+    "ruler": "Morgan le Fay",
+    "baronOrFaction": "Swamp Queen’s Coven & Wandering Barbarians",
+    "tagline": "Floating Islands, Crystal Beasts, and Mad Magic",
+    "summary": "Weirdworld defies every law of geometry and sanity. Fractured islands drift above boiling purple seas, connected by giant rainbow bridges, crystalline caves, and towering mushroom forests.\n\nWizards riding fire-breathing dragons clash with wandering barbarians, ape-men, and sorceresses in a kaleidoscopic realm where anything can happen—and usually tries to eat you.",
+    "history": "Stitched together from lost fantasy realms and broken dimensions, Weirdworld became a magnet for drifters who slipped through Battleworld’s cracks.\n\nSorceress Morgan le Fay claims dominion from her floating castle, though half the domain’s wild tribes ignore her edicts.",
+    "lore": "Compasses spin wildly in Weirdworld, and rivers occasionally flow upward into the clouds. Travelers trade enchanted amulets and monster fangs at floating bazaars.\n\nLegends say a hidden portal at the bottom of the Swamp of Doom leads home—if one survives the journey.",
+    "notableEvents": [
+      "Arkon’s Quest across the Crystal Archipelago",
+      "Clash of the Dragon-Knights over the Purple Sea",
+      "Uprising against Morgan le Fay’s Floating Spire"
+    ],
+    "originReality": "Shattered Fantasy Realms",
+    "characterIds": [
+      "arkon-weirdworld"
+    ],
+    "dangerLevel": 4,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Weirdworld_(Battleworld)",
+    "onomatopoeia": "KRAA-ZAP!"
+  },
+  {
+    "id": "limbo",
+    "name": "Limbo",
+    "color": "#EA580C",
+    "terrainType": "inferno",
+    "polygon": [
+      [
+        -10.81,
+        -180
+      ],
+      [
+        -0.77,
+        -180
+      ],
+      [
+        8.92,
+        -176.81
+      ],
+      [
+        12.16,
+        -165.32
+      ],
+      [
+        12.04,
+        -154.74
+      ],
+      [
+        11.68,
+        -146.78
+      ],
+      [
+        11.2,
+        -140
+      ],
+      [
+        10.6,
+        -133.51
+      ],
+      [
+        9.81,
+        -126.54
+      ],
+      [
+        8,
+        -118.78
+      ],
+      [
+        1.18,
+        -115.44
+      ],
+      [
+        -5.28,
+        -112.3
+      ],
+      [
+        -12.47,
+        -112.46
+      ],
+      [
+        -19.19,
+        -112.74
+      ],
+      [
+        -26.19,
+        -113.05
+      ],
+      [
+        -32,
+        -117.49
+      ],
+      [
+        -32,
+        -127.67
+      ],
+      [
+        -32,
+        -134.38
+      ],
+      [
+        -32,
+        -140
+      ],
+      [
+        -32,
+        -145.62
+      ],
+      [
+        -32,
+        -152.33
+      ],
+      [
+        -32,
+        -162.51
+      ],
+      [
+        -29.83,
+        -180
+      ],
+      [
+        -20.23,
+        -180
+      ]
+    ],
+    "ruler": "Baron Scott Summers (Goblin Prince)",
+    "baronOrFaction": "X-Men of Limbo & Demon Hordes",
+    "tagline": "An Eternal Inferno Held Back by Steel and Sorcery",
+    "summary": "Limbo is a scorched, volcanic domain locked in perpetual twilight. Rivers of molten magma wind past ruined skyscrapers draped in demonic obsidian spikes, while winged fiends circle overhead.\n\nEvery year on the anniversary of the Inferno, the X-Men descend into the abyssal pits to rescue hostages and push back the demonic tide.",
+    "history": "Claimed from a timeline where a demonic invasion of Manhattan never ended, Limbo was walled off by magical wards to keep its fiends from swarming neighboring lands.\n\nFor five agonizing years, Colossus, Magik, and their allies have fought tooth and nail to reclaim one lost soul.",
+    "lore": "The air in Limbo tastes of brimstone and ozone. Only Illyana’s Soulsword and stepping discs allow mutants to navigate the shifting demonic geometry.\n\nBells toll across the ash-plains whenever a new rift tears open in the earth.",
+    "notableEvents": [
+      "The Annual Inferno Descent of the X-Men",
+      "Rise of the Goblin Queen’s Citadel",
+      "Magik’s Final Stand at the Abyssal Gate"
+    ],
+    "originReality": "Earth-91240 (Endless Inferno)",
+    "characterIds": [
+      "magik-limbo"
+    ],
+    "dangerLevel": 5,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Limbo_(Battleworld)",
+    "onomatopoeia": "BOOM-ROAR!"
+  },
+  {
+    "id": "hydra-empire",
+    "name": "The Hydra Empire",
+    "color": "#15803D",
+    "terrainType": "hydra",
+    "polygon": [
+      [
+        49.68,
+        -93.11
+      ],
+      [
+        52.51,
+        -106.26
+      ],
+      [
+        58.62,
+        -111.69
+      ],
+      [
+        65.24,
+        -120.79
+      ],
+      [
+        72.53,
+        -114.71
+      ],
+      [
+        77.33,
+        -92.99
+      ],
+      [
+        79,
+        -62
+      ],
+      [
+        74.61,
+        -40.22
+      ],
+      [
+        67.95,
+        -37.64
+      ],
+      [
+        63.13,
+        -36.55
+      ],
+      [
+        59.06,
+        -35.87
+      ],
+      [
+        55.12,
+        -35.36
+      ],
+      [
+        50.78,
+        -34.9
+      ],
+      [
+        46.98,
+        -37.97
+      ],
+      [
+        43.59,
+        -41.78
+      ],
+      [
+        39.83,
+        -45.43
+      ],
+      [
+        35.04,
+        -49.41
+      ],
+      [
+        31.89,
+        -55.26
+      ],
+      [
+        36.84,
+        -62
+      ],
+      [
+        39.84,
+        -66.85
+      ],
+      [
+        42.04,
+        -70.94
+      ],
+      [
+        43.9,
+        -74.89
+      ],
+      [
+        45.67,
+        -79.24
+      ],
+      [
+        47.54,
+        -84.76
+      ]
+    ],
+    "ruler": "Arnim Zola & Baron Strucker",
+    "baronOrFaction": "Supreme Hydra Council",
+    "tagline": "Cut Off One Head, Two More Take Its Place",
+    "summary": "The Hydra Empire is a bleak, militarized expanse of brutalist fortresses, smokestack war-factories, and endless parade grounds. Green-armored troopers march beneath towering banners bearing the six-tentacled skull.\n\nRuled by the biomechanical intellect of Arnim Zola, the domain’s citizens live under constant propaganda while underground rebels whisper of freedom.",
+    "history": "Salvaged from a world where Hydra triumphed over the Allies, this empire eagerly bent the knee to Doom—while secretly stockpiling forbidden weapons in underground silos.\n\nWhen a rebellious wanderer accidentally stumbled into their borders, the regime unleashed its full mechanical fury.",
+    "lore": "Giant speakers broadcast loyalty oaths every hour across the gray streets. Genetic vats beneath Zola’s spire churn out bio-engineered monsters to guard the borders.\n\nYet graffiti bearing a tattered shield still appears on fortress walls overnight.",
+    "notableEvents": [
+      "Purge of the Northern Resistance Cells",
+      "Zola’s Secret Bio-Weapon Unveiling",
+      "The Hail Hydra Uprising"
+    ],
+    "originReality": "Earth-85826 (Hydra Ascendant)",
+    "characterIds": [
+      "armin-zola-hydra"
+    ],
+    "dangerLevel": 4,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Hydra_Empire",
+    "onomatopoeia": "KLANG-BOOM!"
+  },
+  {
+    "id": "monarchy-of-m",
+    "name": "The Monarchy of M",
+    "color": "#991B1B",
+    "terrainType": "royal",
+    "polygon": [
+      [
+        51.26,
+        16.89
+      ],
+      [
+        55.24,
+        17.35
+      ],
+      [
+        58.9,
+        17.86
+      ],
+      [
+        62.73,
+        18.53
+      ],
+      [
+        67.34,
+        19.61
+      ],
+      [
+        73.85,
+        22.13
+      ],
+      [
+        72.68,
+        42
+      ],
+      [
+        70.3,
+        55.23
+      ],
+      [
+        67.43,
+        64.67
+      ],
+      [
+        63.95,
+        72.26
+      ],
+      [
+        59.39,
+        79.13
+      ],
+      [
+        54.46,
+        75.46
+      ],
+      [
+        50.48,
+        70.27
+      ],
+      [
+        46.81,
+        66.38
+      ],
+      [
+        43.02,
+        62.99
+      ],
+      [
+        38.58,
+        59.6
+      ],
+      [
+        32.57,
+        55.71
+      ],
+      [
+        34.56,
+        48.14
+      ],
+      [
+        38.77,
+        42
+      ],
+      [
+        41.36,
+        37.56
+      ],
+      [
+        43.27,
+        33.79
+      ],
+      [
+        44.91,
+        30.13
+      ],
+      [
+        46.5,
+        26.07
+      ],
+      [
+        48.22,
+        20.85
+      ]
+    ],
+    "ruler": "King Erik Magnus",
+    "baronOrFaction": "House of M Royal Guard",
+    "tagline": "A Gilded Kingdom of Mutant Nobility",
+    "summary": "The Monarchy of M is a breathtaking realm of crimson-and-gold palaces, grand opera houses, and sky-piercing cathedrals where mutants rule as an untouchable aristocracy. Humans live as second-class citizens in the lower wards.\n\nKing Magnus commands absolute magnetic power from his Genoshan throne, yet family intrigue and secret human-mutant alliances threaten to crack the crown.",
+    "history": "Born from a reality where mutants became Earth’s dominant species, the Monarchy of M entered Battleworld as one of Doom’s proudest vassal states.\n\nOver time, however, radical insurgents and rebellious heirs began questioning Magnus’s aging grip on power.",
+    "lore": "Magnetic monorails glide silently between floating marble arches. Royal balls glitter with mutant dignitaries while Hawkeye’s underground resistance strikes from the slums.\n\nEven the palace’s steel walls are forged so Magnus can reshape them with a wave of his hand.",
+    "notableEvents": [
+      "The Royal Jubilee of Genosha",
+      "Hawkeye’s Underground Strike on the Armory",
+      "Internal Clash within the House of M"
+    ],
+    "originReality": "Earth-58163 (House of M)",
+    "characterIds": [
+      "magneto-monarchy"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Monarchy_of_M",
+    "onomatopoeia": "VWOOM!"
+  },
+  {
+    "id": "sentinel-territories",
+    "name": "The Sentinel Territories",
+    "color": "#7E22CE",
+    "terrainType": "industrial",
+    "polygon": [
+      [
+        55,
+        99.53
+      ],
+      [
+        56.8,
+        90.22
+      ],
+      [
+        58.31,
+        80.43
+      ],
+      [
+        63.19,
+        73.61
+      ],
+      [
+        66.82,
+        66.22
+      ],
+      [
+        69.78,
+        57.25
+      ],
+      [
+        72.27,
+        44.97
+      ],
+      [
+        73.95,
+        26.25
+      ],
+      [
+        76.96,
+        7.78
+      ],
+      [
+        78.86,
+        -19.13
+      ],
+      [
+        78.82,
+        -52.58
+      ],
+      [
+        78.16,
+        -84.88
+      ],
+      [
+        74.21,
+        -109.45
+      ],
+      [
+        67.36,
+        -125.35
+      ],
+      [
+        65.54,
+        -144.67
+      ],
+      [
+        61.9,
+        -159.57
+      ],
+      [
+        63.93,
+        -179.64
+      ],
+      [
+        64.88,
+        163.75
+      ],
+      [
+        64.4,
+        151.86
+      ],
+      [
+        63.3,
+        142.55
+      ],
+      [
+        61.74,
+        134.48
+      ],
+      [
+        59.56,
+        126.71
+      ],
+      [
+        56.3,
+        118.44
+      ],
+      [
+        52.23,
+        108.84
+      ]
+    ],
+    "ruler": "Master Mold",
+    "baronOrFaction": "Sentinel Collective",
+    "tagline": "Frozen Wastelands Patrolled by Giant Hunters",
+    "summary": "Crowning the freezing northern pole of Battleworld, the Sentinel Territories are a bleak expanse of icy tundra, bombed-out internment camps, and towering robotic foundries. Three-story purple-and-crimson Sentinels stomp across the snowdrifts, scanning every thermal signature for mutant genes.\n\nSmall pockets of survivors huddle in subterranean bunkers, praying the giant hunters pass them by.",
+    "history": "Preserved from a grim future where automated mutant-hunters overtook humanity, this frozen domain serves as a stark warning to neighboring realms.\n\nMaster Mold operates from a buried arctic core, endlessly refining its hunter-killer designs.",
+    "lore": "The northern aurora reflects off the metallic hulls of patrolling Sentinels, casting eerie violet light across the ice. Snowstorms rarely hide fugitives from their thermal sensors.\n\nRumors speak of a handful of surviving X-Men plotting one final strike against Master Mold’s reactor.",
+    "notableEvents": [
+      "Activation of the Arctic Omega Foundry",
+      "The Mutant Underground’s Raid on Camp Zero",
+      "Rebellion of the Reprogrammed Sentinel Unit"
+    ],
+    "originReality": "Earth-811 (Days of Future Past)",
+    "characterIds": [
+      "sentinel-master-mold"
+    ],
+    "dangerLevel": 5,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Sentinel_Territories",
+    "onomatopoeia": "BWOOOM!"
+  },
+  {
+    "id": "technopolis",
+    "name": "Technopolis",
+    "color": "#0EA5E9",
+    "terrainType": "cyber",
+    "polygon": [
+      [
+        5.6,
+        20.95
+      ],
+      [
+        11.08,
+        20.68
+      ],
+      [
+        15.09,
+        25.08
+      ],
+      [
+        17.77,
+        29.49
+      ],
+      [
+        20,
+        33.41
+      ],
+      [
+        22.12,
+        37.39
+      ],
+      [
+        24.38,
+        42
+      ],
+      [
+        27.1,
+        48.23
+      ],
+      [
+        27.51,
+        55.91
+      ],
+      [
+        22.67,
+        60.44
+      ],
+      [
+        17.76,
+        64.62
+      ],
+      [
+        11.74,
+        66.62
+      ],
+      [
+        5.43,
+        67.15
+      ],
+      [
+        -0.93,
+        66.53
+      ],
+      [
+        -6.71,
+        63.77
+      ],
+      [
+        -12.26,
+        60.38
+      ],
+      [
+        -9.37,
+        50.88
+      ],
+      [
+        -7.65,
+        45.65
+      ],
+      [
+        -6.4,
+        42
+      ],
+      [
+        -5.33,
+        38.97
+      ],
+      [
+        -4.3,
+        36.08
+      ],
+      [
+        -3.15,
+        32.91
+      ],
+      [
+        -1.68,
+        28.89
+      ],
+      [
+        0.59,
+        22.73
+      ]
+    ],
+    "ruler": "Baron Tony Stark",
+    "baronOrFaction": "Stark Industries & Grand Marshal Rhodes",
+    "tagline": "A City Where Armor Is Life Itself",
+    "summary": "Technopolis is a dazzling, rain-slicked metropolis of holographic skyscrapers and sky-bridges where every single resident wears high-tech powered armor. An incurable airborne virus plagues the atmosphere, making bare skin outside sealed domes fatal.\n\nBaron Tony Stark and his rival Arno compete fiercely to sell life-saving suits while Grand Marshal James Rhodes enforces Doom’s peace from the skies.",
+    "history": "Salvaged from a world ravaged by an engineered techno-virus, Technopolis turned survival into a sleek consumer market.\n\nTensions simmered between the Stark brothers until a string of mysterious armored murders threatened to expose a dark conspiracy.",
+    "lore": "Neon signs advertise the latest exo-frame upgrades alongside oxygen filtration plans. Beneath the glittering upper spires, impoverished citizens patch together rusted scrap-armor just to survive.\n\nWhen Grand Marshal Rhodes flies overhead, his sonic boom rattles every visor in the district.",
+    "notableEvents": [
+      "The Outbreak of the Airborne Techno-Plague",
+      "Murder Investigation of Spymaster",
+      "Armored Duel between Tony and Arno Stark"
+    ],
+    "originReality": "Earth-12311 (Armor Wars)",
+    "characterIds": [
+      "iron-baron-technopolis"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Technopolis",
+    "onomatopoeia": "PEW-CLANG!"
+  },
+  {
+    "id": "timely",
+    "name": "Timely",
+    "color": "#64748B",
+    "terrainType": "noir",
+    "polygon": [
+      [
+        52.85,
+        -35.1
+      ],
+      [
+        56.93,
+        -35.58
+      ],
+      [
+        60.87,
+        -36.15
+      ],
+      [
+        65.19,
+        -36.96
+      ],
+      [
+        70.66,
+        -38.48
+      ],
+      [
+        78.43,
+        -41.06
+      ],
+      [
+        78.45,
+        -8
+      ],
+      [
+        75.8,
+        14.8
+      ],
+      [
+        70.23,
+        20.53
+      ],
+      [
+        64.88,
+        18.99
+      ],
+      [
+        60.75,
+        18.16
+      ],
+      [
+        57.07,
+        17.59
+      ],
+      [
+        53.32,
+        17.11
+      ],
+      [
+        49.11,
+        16.25
+      ],
+      [
+        46.38,
+        11.64
+      ],
+      [
+        43.52,
+        7.53
+      ],
+      [
+        40.14,
+        3.36
+      ],
+      [
+        38.29,
+        -2.11
+      ],
+      [
+        41.38,
+        -8
+      ],
+      [
+        43.4,
+        -12.57
+      ],
+      [
+        44.96,
+        -16.67
+      ],
+      [
+        46.33,
+        -20.86
+      ],
+      [
+        47.65,
+        -25.75
+      ],
+      [
+        49.04,
+        -32.4
+      ]
+    ],
+    "ruler": "Mayor Wilson Fisk",
+    "baronOrFaction": "Noir Syndicates & Vigilantes",
+    "tagline": "Shadows, Fedoras, and Rain-Slicked Secrets",
+    "summary": "Timely is a monochromatic, fog-choked city frozen in the gritty 1930s. Steam rises from cobblestone grates while trench-coated detectives, crooked cops, and tommy-gun mobsters clash beneath flickering streetlamps.\n\nThough seemingly quiet compared to Battleworld’s cosmic domains, Timely’s back-alley conspiracies often reach straight into Castle Doom’s archives.",
+    "history": "Stitched from a noir-era reality of hardboiled justice, Timely became a haven for spies, smugglers, and detectives investigating Battleworld’s forgotten past.\n\nVigilantes like Spider-Man Noir patrol the rooftops, keeping mob bosses in check.",
+    "lore": "Jazz music drifts from smoky speakeasies where informants trade rumors for silver. The sky above Timely is perpetually overcast, lending every rooftop standoff a dramatic silhouette.\n\nSecret ledgers hidden inside newspaper presses hold names of Barons who deal in contraband.",
+    "notableEvents": [
+      "The Midnight Docklands Shootout",
+      "Spider-Man Noir’s Raid on the Fisk Warehouse",
+      "Uncovering of the Forbidden Multiverse Files"
+    ],
+    "originReality": "Earth-90214 (Noir Era)",
+    "characterIds": [
+      "spider-man-noir"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Timely_(Battleworld)",
+    "onomatopoeia": "BANG-CLICK!"
+  },
+  {
+    "id": "mondo-city",
+    "name": "Mondo City",
+    "color": "#F97316",
+    "terrainType": "industrial",
+    "polygon": [
+      [
+        18.25,
+        114.95
+      ],
+      [
+        24.37,
+        113.43
+      ],
+      [
+        30.77,
+        114.17
+      ],
+      [
+        36.05,
+        118.56
+      ],
+      [
+        35.87,
+        128.53
+      ],
+      [
+        35.31,
+        135.01
+      ],
+      [
+        34.63,
+        140
+      ],
+      [
+        33.85,
+        144.44
+      ],
+      [
+        32.87,
+        148.95
+      ],
+      [
+        31.51,
+        154.15
+      ],
+      [
+        29.28,
+        161.11
+      ],
+      [
+        24.7,
+        172.28
+      ],
+      [
+        14.66,
+        -175.95
+      ],
+      [
+        4.9,
+        -178.76
+      ],
+      [
+        2.68,
+        166.89
+      ],
+      [
+        2.88,
+        156.32
+      ],
+      [
+        2.96,
+        149.59
+      ],
+      [
+        2.99,
+        144.49
+      ],
+      [
+        3,
+        140
+      ],
+      [
+        2.99,
+        135.51
+      ],
+      [
+        2.96,
+        130.41
+      ],
+      [
+        2.88,
+        123.68
+      ],
+      [
+        5.94,
+        117.73
+      ],
+      [
+        12.34,
+        116.32
+      ]
+    ],
+    "ruler": "Boss Cage",
+    "baronOrFaction": "Mondo Enforcers & Megablock Gangs",
+    "tagline": "Concrete Megablocks and Unbreakable Fists",
+    "summary": "Mondo City is a sprawling, congested urban canyon of towering concrete megablocks, elevated highways, and noisy street markets. Overcrowded and fiercely territorial, its districts are carved up between armored marshals and hardened street syndicates.\n\nAt the center of the sprawl, the indestructible Boss Cage keeps rival gangs in line with overwhelming strength.",
+    "history": "Formed from a dystopian mega-metropolis, Mondo City’s sheer density makes it nearly impossible for outside Barons to occupy.\n\nDoom’s Thor Corps rarely descends into its labyrinthine lower levels, leaving local justice to whoever hits hardest.",
+    "lore": "Neon kanji and graffiti cover every concrete pillar from ground to skyway. Street vendors sell synthetic noodles beneath roaring monorails.\n\nIn Mondo City, reputation is currency—and surviving a bout in the sector rings earns instant respect.",
+    "notableEvents": [
+      "The Great Megablock Lockdown",
+      "Turf War for Sector 9",
+      "Boss Cage’s Stand against Rogue Cyber-Enforcers"
+    ],
+    "originReality": "Dystopian Mega-Metropolis Variant",
+    "characterIds": [
+      "judge-dredd-mondo"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Mondo_City",
+    "onomatopoeia": "KRAKOOM!"
+  },
+  {
+    "id": "egyptia",
+    "name": "Egyptia",
+    "color": "#EAB308",
+    "terrainType": "desert",
+    "polygon": [
+      [
+        -12.63,
+        113.99
+      ],
+      [
+        -5.84,
+        113.89
+      ],
+      [
+        0.15,
+        117.03
+      ],
+      [
+        2.88,
+        123.68
+      ],
+      [
+        2.96,
+        130.41
+      ],
+      [
+        2.99,
+        135.51
+      ],
+      [
+        3,
+        140
+      ],
+      [
+        2.99,
+        144.49
+      ],
+      [
+        2.96,
+        149.59
+      ],
+      [
+        2.88,
+        156.32
+      ],
+      [
+        2.68,
+        166.89
+      ],
+      [
+        -0.77,
+        180
+      ],
+      [
+        -10.81,
+        180
+      ],
+      [
+        -20.23,
+        180
+      ],
+      [
+        -29.83,
+        180
+      ],
+      [
+        -32,
+        162.51
+      ],
+      [
+        -32,
+        152.33
+      ],
+      [
+        -32,
+        145.62
+      ],
+      [
+        -32,
+        140
+      ],
+      [
+        -32,
+        134.38
+      ],
+      [
+        -32,
+        127.67
+      ],
+      [
+        -32,
+        117.49
+      ],
+      [
+        -25.77,
+        114.29
+      ],
+      [
+        -19.03,
+        114.13
+      ]
+    ],
+    "ruler": "Pharaoh Khonshu",
+    "baronOrFaction": "Lunar Priesthood & Desert Rebels",
+    "tagline": "Golden Sands and Ancient Moon-Gods",
+    "summary": "Egyptia is a blistering desert kingdom dominated by colossal golden pyramids, sandstone obelisks, and the winding life-giving waters of a mystic river. Pharaoh Khonshu rules through an army of enchanted mummies, mutant overseers, and sun-baked legions.\n\nYet under the silver light of the crescent moon, masked rebels led by Marc Spector strike from hidden dunes to free the enslaved.",
+    "history": "Preserved from a reality where ancient Egyptian dynasties fused with cosmic and mutant power, Egyptia stands as one of Battleworld’s most visually striking domains.\n\nDespite Khonshu’s divine posturing, endless desert insurgencies keep the Pharaoh’s priests constantly on edge.",
+    "lore": "Hieroglyphs etched into the Great Pyramid glow softly at midnight, channeling lunar energy into Khonshu’s temple.\n\nCaravans crossing the shifting dunes carry spices, gold, and whispered tales of a silver-cloaked avenger.",
+    "notableEvents": [
+      "Awakening of the Tomb Guards",
+      "The Crescent Rebellion at the Temple of Khonshu",
+      "Sandstorm Clash along the Eastern Border"
+    ],
+    "originReality": "Earth-51910 (Eternal Dynasty)",
+    "characterIds": [
+      "moon-knight-egyptia"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Egyptia",
+    "onomatopoeia": "SHING!"
+  },
+  {
+    "id": "valley-of-doom",
+    "name": "The Valley of Doom",
+    "color": "#B45309",
+    "terrainType": "western",
+    "polygon": [
+      [
+        29.17,
+        -108.7
+      ],
+      [
+        35,
+        -108.07
+      ],
+      [
+        40.57,
+        -107.37
+      ],
+      [
+        46.59,
+        -106.46
+      ],
+      [
+        50.92,
+        -100.2
+      ],
+      [
+        48.66,
+        -88.74
+      ],
+      [
+        46.66,
+        -82
+      ],
+      [
+        44.85,
+        -77.15
+      ],
+      [
+        43.07,
+        -73.06
+      ],
+      [
+        41.09,
+        -69.11
+      ],
+      [
+        38.61,
+        -64.76
+      ],
+      [
+        34.93,
+        -59.24
+      ],
+      [
+        28.65,
+        -52.96
+      ],
+      [
+        22.7,
+        -55.5
+      ],
+      [
+        17.53,
+        -59.44
+      ],
+      [
+        15.35,
+        -65.95
+      ],
+      [
+        17.9,
+        -73.69
+      ],
+      [
+        19.29,
+        -78.44
+      ],
+      [
+        20.24,
+        -82
+      ],
+      [
+        21,
+        -85.13
+      ],
+      [
+        21.71,
+        -88.27
+      ],
+      [
+        22.44,
+        -91.9
+      ],
+      [
+        23.28,
+        -96.8
+      ],
+      [
+        24.33,
+        -104.95
+      ]
+    ],
+    "ruler": "Mayor Wilson Fisk (Frontier)",
+    "baronOrFaction": "Frontier Outlaws & Sheriff Red Wolf",
+    "tagline": "Red-Rock Mesas and Six-Shooter Justice",
+    "summary": "The Valley of Doom is a sun-bleached frontier of red-rock canyons, dusty boomtowns, and iron railroad tracks stretching across the prairie. Outlaw gangs, corrupt cattle barons, and steam-powered bandits clash beneath a blazing desert sky.\n\nStanding between the town of Timely and total lawlessness is Sheriff Red Wolf, whose steady aim and unyielding courage keep hope alive.",
+    "history": "Pulled from an alternate 1872 frontier, the Valley of Doom survived on grit, gunpowder, and coal. When crooked Mayor Fisk tried to dam the river and seize every homestead, local heroes rose up.\n\nThough lacking cosmic weapons, the domain’s frontier defenders proved just as fearless as any armored knight.",
+    "lore": "Saloon doors swing in the dry wind while steam locomotives whistle across wooden trestles. Prospectors still pan for gold in the canyon creeks, wary of ambush.\n\nA silver star pinned to a leather vest still means something out on the mesa.",
+    "notableEvents": [
+      "Showdown at the Timely Dam",
+      "The Great Iron Horse Train Robbery",
+      "Red Wolf’s Defense of the Frontier Town"
+    ],
+    "originReality": "Earth-51920 (1872 Frontier)",
+    "characterIds": [
+      "red-wolf-valley"
+    ],
+    "dangerLevel": 3,
+    "readMoreUrl": "https://marvel.fandom.com/wiki/Valley_of_Doom",
+    "onomatopoeia": "PEW-PEW!"
+  }
+]

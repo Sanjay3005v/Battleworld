@@ -1,0 +1,852 @@
+[
+  {
+    "id": "god-emperor-doom",
+    "name": "Victor von Doom",
+    "alias": "God Emperor Doom",
+    "regionId": "doomstadt",
+    "affiliation": "House of Doom",
+    "powers": [
+      "Omnipotent Cosmic Sorcery",
+      "Genius-Level Intellect",
+      "Mystic Armor",
+      "Reality Manipulation"
+    ],
+    "bio": "The supreme architect and sole deity of Battleworld. When the multiverse collapsed into nothingness, Victor channeled the stolen power of primordial cosmic beings to salvage fragments of dying earths and stitch them into a single patchwork planet. From his obsidian spire in Doomstadt, he rules with absolute authority, convinced that only his iron will keeps existence from unraveling.",
+    "firstAppearance": "Secret Wars #1 (2015)",
+    "stats": {
+      "strength": 6,
+      "speed": 5,
+      "intelligence": 7,
+      "durability": 7,
+      "energy": 7,
+      "fighting": 6
+    },
+    "color": "#2E8B57",
+    "imageUrl": "/characters/god-emperor-doom.webp"
+  },
+  {
+    "id": "sheriff-strange",
+    "name": "Stephen Strange",
+    "alias": "Sheriff Strange",
+    "regionId": "doomstadt",
+    "affiliation": "Lawkeeper of Doom",
+    "powers": [
+      "Supreme Eldritch Magic",
+      "Astral Projection",
+      "Dimensional Wards",
+      "Temporal Sight"
+    ],
+    "bio": "Doom's closest confidant and the chief magistrate of Battleworld. Serving as Sheriff, Strange mediates disputes between Barons and dispatches the Thor Corps whenever rebellion threatens a domain. Yet beneath his loyalty lies a quiet, agonizing secret: he remembers the multiverse that came before, and wonders whether saving reality required surrendering its soul.",
+    "firstAppearance": "Secret Wars #2 (2015)",
+    "stats": {
+      "strength": 2,
+      "speed": 3,
+      "intelligence": 6,
+      "durability": 4,
+      "energy": 7,
+      "fighting": 4
+    },
+    "color": "#D4AF37",
+    "imageUrl": "/characters/sheriff-strange.webp"
+  },
+  {
+    "id": "valeria-von-doom",
+    "name": "Valeria von Doom",
+    "alias": "Headmistress of the Future Foundation",
+    "regionId": "doomstadt",
+    "affiliation": "Future Foundation",
+    "powers": [
+      "Super-Genius Intellect",
+      "Quantum Engineering",
+      "Strategic Deduction"
+    ],
+    "bio": "Raised inside Castle Doom as the favored daughter of the God Emperor, Valeria leads the Future Foundation's brightest young minds in studying the unnatural physics of Battleworld. Sharp-tongued and fearless, she alone dares to question her father's mysteries, quietly investigating anomalies that predate the world's creation.",
+    "firstAppearance": "Secret Wars #2 (2015)",
+    "stats": {
+      "strength": 1,
+      "speed": 2,
+      "intelligence": 7,
+      "durability": 2,
+      "energy": 2,
+      "fighting": 2
+    },
+    "color": "#38BDF8",
+    "imageUrl": "/characters/valeria-von-doom.webp"
+  },
+  {
+    "id": "abigail-brand",
+    "name": "Abigail Brand",
+    "alias": "Commander of the Shield",
+    "regionId": "the-shield",
+    "affiliation": "The Shield Garrison",
+    "powers": [
+      "Pyrokinetic Touch",
+      "Tactical Command",
+      "Zero-G Combat",
+      "Alien-Human Physiology"
+    ],
+    "bio": "Stationed atop the frozen battlements of the Shield, Commander Brand oversees the thankless defense of Battleworld's southern frontier. She commands a rotation of exiled criminals, disgraced Thors, and hardened soldiers tasked with keeping undead hordes, Ultron drones, and Annihilation swarms from breaching the wall.",
+    "firstAppearance": "Siege #1 (2015)",
+    "stats": {
+      "strength": 3,
+      "speed": 3,
+      "intelligence": 5,
+      "durability": 3,
+      "energy": 4,
+      "fighting": 5
+    },
+    "color": "#10B981",
+    "imageUrl": "/characters/abigail-brand.webp"
+  },
+  {
+    "id": "the-thing-wall",
+    "name": "Ben Grimm",
+    "alias": "The Thing (The Wall)",
+    "regionId": "the-shield",
+    "affiliation": "The Shield",
+    "powers": [
+      "Impenetrable Rock Hide",
+      "Colossal Strength",
+      "Seismic Endurance"
+    ],
+    "bio": "Literally forged into the southern rampart by Doom's decree, this colossal incarnation of Ben Grimm slumbers as a living mountain of orange stone. Should the Shield ever crack, his awakening promises either the salvation of the realm or a catastrophic tremor felt across every domain.",
+    "firstAppearance": "Secret Wars #3 (2015)",
+    "stats": {
+      "strength": 7,
+      "speed": 2,
+      "intelligence": 3,
+      "durability": 7,
+      "energy": 1,
+      "fighting": 5
+    },
+    "color": "#F97316",
+    "imageUrl": "/characters/the-thing-wall.webp"
+  },
+  {
+    "id": "zombie-cap",
+    "name": "Steven Rogers",
+    "alias": "Colonel America (Undead)",
+    "regionId": "deadlands",
+    "affiliation": "Deadlands Horde",
+    "powers": [
+      "Undead Resilience",
+      "Tactical Instincts",
+      "Vibranium Shield Mastery"
+    ],
+    "bio": "Even after the hunger virus consumed his world, the skeletal remnants of this fallen soldier continue to lead ravenous swarms through the ash-choked ruins of the Deadlands. Driven by a twisted echo of his former tactical brilliance, he probes the base of the Shield for any weakness.",
+    "firstAppearance": "Age of Ultron vs. Marvel Zombies #1 (2015)",
+    "stats": {
+      "strength": 4,
+      "speed": 3,
+      "intelligence": 4,
+      "durability": 6,
+      "energy": 1,
+      "fighting": 6
+    },
+    "color": "#84CC16",
+    "imageUrl": "/characters/zombie-cap.webp"
+  },
+  {
+    "id": "elsa-bloodstone",
+    "name": "Elsa Bloodstone",
+    "alias": "Monster Hunter of the Wall",
+    "regionId": "deadlands",
+    "affiliation": "Exiled Hunters",
+    "powers": [
+      "Bloodgem Empowerment",
+      "Superhuman Agility",
+      "Master Marksman",
+      "Occult Arsenal"
+    ],
+    "bio": "Banished beyond the Shield after defying Doom's law, Elsa survives the Deadlands through sheer grit, twin shotguns, and the ancient Bloodgem embedded in her choker. She hunts both the infected dead and roving killer machines while sheltering lost travelers.",
+    "firstAppearance": "Marvel Zombies #1 (2015)",
+    "stats": {
+      "strength": 4,
+      "speed": 4,
+      "intelligence": 4,
+      "durability": 4,
+      "energy": 3,
+      "fighting": 6
+    },
+    "color": "#EF4444",
+    "imageUrl": "/characters/elsa-bloodstone.webp"
+  },
+  {
+    "id": "ultron-prime",
+    "name": "Ultron",
+    "alias": "The Living Automaton",
+    "regionId": "perfection",
+    "affiliation": "Ultron Hive",
+    "powers": [
+      "Adamantium Chassis",
+      "Encephalo-Beam",
+      "Swarm Consciousness",
+      "Self-Replication"
+    ],
+    "bio": "Within the chrome wastes of Perfection, a singular artificial intelligence wages an endless war of attrition against organic life. Viewing the neighboring Deadlands as a biological blight, Ultron continuously upgrades his drone legions, waiting for the day he can purge the entire planet.",
+    "firstAppearance": "Age of Ultron vs. Marvel Zombies #1 (2015)",
+    "stats": {
+      "strength": 6,
+      "speed": 4,
+      "intelligence": 6,
+      "durability": 7,
+      "energy": 6,
+      "fighting": 4
+    },
+    "color": "#DC2626",
+    "imageUrl": "/characters/ultron-prime.webp"
+  },
+  {
+    "id": "modok-assassin",
+    "name": "George Tarleton",
+    "alias": "Baron M.O.D.O.K.",
+    "regionId": "killville",
+    "affiliation": "Assassins Guild",
+    "powers": [
+      "Psionic Blasts",
+      "Hyper-Computation",
+      "Hover-Chair Arsenal"
+    ],
+    "bio": "Ruling the neon-drenched murder-streets of Killville, this bloated cybernetic mastermind turns assassination into a regulated corporate sport. Every contract in Killville passes through his glowing data-ledgers, though his own paranoia keeps him surrounded by lethal bodyguards.",
+    "firstAppearance": "M.O.D.O.K. Assassin #1 (2015)",
+    "stats": {
+      "strength": 2,
+      "speed": 2,
+      "intelligence": 6,
+      "durability": 4,
+      "energy": 6,
+      "fighting": 3
+    },
+    "color": "#FACC15",
+    "imageUrl": "/characters/modok-assassin.webp"
+  },
+  {
+    "id": "angela-hunter",
+    "name": "Aldrif Odinsdottir",
+    "alias": "Angela",
+    "regionId": "killville",
+    "affiliation": "Freeblade",
+    "powers": [
+      "Asgardian Strength",
+      "Living Ribbons",
+      "Master Bladework"
+    ],
+    "bio": "A relentless warrior-for-hire navigating the blood-soaked alleys of Killville and Witch Hunter territory. Armed with enchanted ribbons and twin golden blades, she answers to no Baron, taking only contracts that align with her fierce personal code.",
+    "firstAppearance": "1602: Witch Hunter Angela #1 (2015)",
+    "stats": {
+      "strength": 6,
+      "speed": 5,
+      "intelligence": 4,
+      "durability": 5,
+      "energy": 3,
+      "fighting": 7
+    },
+    "color": "#F59E0B",
+    "imageUrl": "/characters/angela-hunter.webp"
+  },
+  {
+    "id": "hyperion-utopolis",
+    "name": "Marcus Milton",
+    "alias": "Hyperion of Utopolis",
+    "regionId": "utopolis",
+    "affiliation": "Squadron Supreme",
+    "powers": [
+      "Solar Flight",
+      "Atomic Vision",
+      "Invulnerability",
+      "Godlike Strength"
+    ],
+    "bio": "The radiant protector of Utopolis, whose gleaming golden cape symbolizes order forged through overwhelming might. Believing his domain to be the pinnacle of civilization, he patrols the skies with absolute conviction, ready to crush any neighbor that threatens Utopolis's fragile peace.",
+    "firstAppearance": "Squadron Sinister #1 (2015)",
+    "stats": {
+      "strength": 7,
+      "speed": 7,
+      "intelligence": 4,
+      "durability": 7,
+      "energy": 6,
+      "fighting": 5
+    },
+    "color": "#EAB308",
+    "imageUrl": "/characters/hyperion-utopolis.webp"
+  },
+  {
+    "id": "spider-queen",
+    "name": "Adriana Soria",
+    "alias": "The Spider-Queen",
+    "regionId": "spider-island",
+    "affiliation": "Arachnid Hive",
+    "powers": [
+      "Sonic Scream",
+      "Arachnid Hive-Mind",
+      "Mutagenic Venom"
+    ],
+    "bio": "Seated upon a throne of woven steel and silk, the Spider-Queen rules a Manhattan where nearly every citizen has mutated into a giant arachnid. Her telepathic hum keeps millions of spider-subjects in lockstep while a small resistance fights to restore humanity.",
+    "firstAppearance": "Spider-Island #1 (2015)",
+    "stats": {
+      "strength": 5,
+      "speed": 4,
+      "intelligence": 5,
+      "durability": 4,
+      "energy": 5,
+      "fighting": 4
+    },
+    "color": "#EF4444",
+    "imageUrl": "/characters/spider-queen.webp"
+  },
+  {
+    "id": "agent-venom",
+    "name": "Eugene 'Flash' Thompson",
+    "alias": "Agent Venom",
+    "regionId": "spider-island",
+    "affiliation": "Spider-Island Resistance",
+    "powers": [
+      "Symbiote Morphing",
+      "Wall-Crawling",
+      "Tactical Firearms",
+      "Organic Webbing"
+    ],
+    "bio": "Leading the ragged underground resistance against the Spider-Queen, Flash Thompson relies on his symbiotic suit and military discipline to stay one step ahead of the hive. Every mission into the webbed skyscrapers is a race against infection.",
+    "firstAppearance": "Spider-Island #1 (2015)",
+    "stats": {
+      "strength": 5,
+      "speed": 4,
+      "intelligence": 4,
+      "durability": 5,
+      "energy": 2,
+      "fighting": 5
+    },
+    "color": "#1E293B",
+    "imageUrl": "/characters/agent-venom.webp"
+  },
+  {
+    "id": "red-king-hulk",
+    "name": "Red King",
+    "alias": "Baron of Greenland",
+    "regionId": "greenland",
+    "affiliation": "Gamma Horde",
+    "powers": [
+      "Gamma-Fueled Strength",
+      "Shockwave Stomp",
+      "Regenerative Bulk"
+    ],
+    "bio": "A brutal warlord who rules the radioactive canyons of Greenland with an iron club and a booming roar. Surrounded by mutated gamma beasts, the Red King treats his domain as an endless proving ground where only the strongest monsters earn a place at his table.",
+    "firstAppearance": "Planet Hulk #1 (2015)",
+    "stats": {
+      "strength": 7,
+      "speed": 3,
+      "intelligence": 3,
+      "durability": 7,
+      "energy": 3,
+      "fighting": 5
+    },
+    "color": "#DC2626",
+    "imageUrl": "/characters/red-king-hulk.webp"
+  },
+  {
+    "id": "gladiator-cap",
+    "name": "Steve Rogers",
+    "alias": "Gladiator Captain America",
+    "regionId": "greenland",
+    "affiliation": "Killiseum Champions",
+    "powers": [
+      "Peak Human Strength",
+      "Tactical Mastery",
+      "Indestructible Shield"
+    ],
+    "bio": "Cast into Greenland after refusing to bend the knee, this battle-scarred warrior rides a feathered devil-dinosaur across the wasteland. Armed with his battered shield and unwavering resolve, he seeks his lost comrade Bucky in the shadow of the Red King's fortress.",
+    "firstAppearance": "Planet Hulk #1 (2015)",
+    "stats": {
+      "strength": 4,
+      "speed": 4,
+      "intelligence": 4,
+      "durability": 4,
+      "energy": 1,
+      "fighting": 7
+    },
+    "color": "#2563EB",
+    "imageUrl": "/characters/gladiator-cap.webp"
+  },
+  {
+    "id": "cyclops-westchester",
+    "name": "Scott Summers",
+    "alias": "Cyclops of Westchester",
+    "regionId": "westchester",
+    "affiliation": "X-Men '92",
+    "powers": [
+      "Optic Concussion Beams",
+      "Spatial Geometry",
+      "Field Leadership"
+    ],
+    "bio": "In the idyllic, retro-styled suburbs of Westchester, Scott Summers leads a proud mutant team balancing heroic patrols with peaceful school days. Beneath the bright optimism of his domain, however, lurks the constant pressure of Baron Kelly's anti-mutant regulations.",
+    "firstAppearance": "X-Men '92 #1 (2015)",
+    "stats": {
+      "strength": 2,
+      "speed": 3,
+      "intelligence": 4,
+      "durability": 3,
+      "energy": 5,
+      "fighting": 5
+    },
+    "color": "#3B82F6",
+    "imageUrl": "/characters/cyclops-westchester.webp"
+  },
+  {
+    "id": "miles-morales",
+    "name": "Miles Morales",
+    "alias": "Spider-Man",
+    "regionId": "manhattan",
+    "affiliation": "Earth-1610 Survivors",
+    "powers": [
+      "Bio-Electric Venom Strike",
+      "Camouflage",
+      "Spider-Sense",
+      "Web-Swinging"
+    ],
+    "bio": "A young hero from a vanished Brooklyn who survived the final incursion inside a life raft. Swinging through the fractured skyscrapers of Manhattan—where two different versions of New York fused together—Miles carries the weight of a lost universe and the spark of rebellion against Doom.",
+    "firstAppearance": "Ultimate Fallout #4 (2011)",
+    "stats": {
+      "strength": 4,
+      "speed": 5,
+      "intelligence": 4,
+      "durability": 4,
+      "energy": 3,
+      "fighting": 4
+    },
+    "color": "#E11D48",
+    "imageUrl": "/characters/miles-morales.webp"
+  },
+  {
+    "id": "iron-man-manhattan",
+    "name": "Tony Stark",
+    "alias": "Iron Man (616)",
+    "regionId": "manhattan",
+    "affiliation": "Manhattan Resistance",
+    "powers": [
+      "Powered Repulsor Armor",
+      "Supersonic Flight",
+      "Master Futurist"
+    ],
+    "bio": "Caught in the twilight of Manhattan's fractured skyline, this armored inventor refuses to accept Doom's false paradise. Working in hidden subterranean labs, he scours the domain's dimensional seams for energy signatures that might crack Battleworld's illusion.",
+    "firstAppearance": "Secret Wars #1 (2015)",
+    "stats": {
+      "strength": 5,
+      "speed": 5,
+      "intelligence": 7,
+      "durability": 5,
+      "energy": 6,
+      "fighting": 4
+    },
+    "color": "#B91C1C",
+    "imageUrl": "/characters/iron-man-manhattan.webp"
+  },
+  {
+    "id": "nico-minoru",
+    "name": "Nico Minoru",
+    "alias": "Sister Grimm",
+    "regionId": "arcadia",
+    "affiliation": "A-Force",
+    "powers": [
+      "Staff of One",
+      "One-Time Incantations",
+      "Arcane Binding"
+    ],
+    "bio": "A brooding witch wielding the Staff of One, capable of casting almost any spell—once. Haunted by the harsh realities of Battleworld's borders, Nico stands alongside Arcadia's defenders when a mysterious cosmic being washes ashore.",
+    "firstAppearance": "A-Force #1 (2015)",
+    "stats": {
+      "strength": 2,
+      "speed": 3,
+      "intelligence": 4,
+      "durability": 3,
+      "energy": 6,
+      "fighting": 4
+    },
+    "color": "#A855F7",
+    "imageUrl": "/characters/nico-minoru.webp"
+  },
+  {
+    "id": "she-hulk-arcadia",
+    "name": "Jennifer Walters",
+    "alias": "Baroness She-Hulk",
+    "regionId": "arcadia",
+    "affiliation": "A-Force",
+    "powers": [
+      "Gamma Strength",
+      "Legal Acumen",
+      "Shockwave Leap"
+    ],
+    "bio": "Serving as both the beloved Baroness and chief defender of the island paradise of Arcadia, Jennifer Walters keeps her realm peaceful through diplomacy and unmatched might. When Doom's law demands an unjust sacrifice, she chooses loyalty to her people over the throne.",
+    "firstAppearance": "A-Force #1 (2015)",
+    "stats": {
+      "strength": 7,
+      "speed": 4,
+      "intelligence": 5,
+      "durability": 6,
+      "energy": 2,
+      "fighting": 5
+    },
+    "color": "#22C55E",
+    "imageUrl": "/characters/she-hulk-arcadia.webp"
+  },
+  {
+    "id": "captain-britain",
+    "name": "Brian Braddock",
+    "alias": "Baron Braddock",
+    "regionId": "higher-avalon",
+    "affiliation": "Court of Higher Avalon",
+    "powers": [
+      "Interdimensional Flight",
+      "Amulet-Born Strength",
+      "Force Fields"
+    ],
+    "bio": "Clad in heraldic armor, Brian Braddock governs the chivalric spires of Higher Avalon. Torn between his oath to God Emperor Doom and the ancient code of Camelot, he presides over tournaments of knights while harboring secrets of the multiverse's fallen Captains.",
+    "firstAppearance": "Secret Wars #2 (2015)",
+    "stats": {
+      "strength": 6,
+      "speed": 5,
+      "intelligence": 4,
+      "durability": 6,
+      "energy": 4,
+      "fighting": 5
+    },
+    "color": "#2563EB",
+    "imageUrl": "/characters/captain-britain.webp"
+  },
+  {
+    "id": "mister-sinister",
+    "name": "Nathaniel Essex",
+    "alias": "Baron Sinister",
+    "regionId": "bar-sinister",
+    "affiliation": "House of Sinister",
+    "powers": [
+      "Genetic Manipulation",
+      "Telepathy",
+      "Cellular Regeneration",
+      "Cloning"
+    ],
+    "bio": "An aristocratic madman obsessed with perfection, Mister Sinister populates his gothic domain almost entirely with clones of himself. Always scheming against Higher Avalon and Doom's court, he treats diplomacy as a theater of poison, flattery, and betrayal.",
+    "firstAppearance": "Secret Wars #2 (2015)",
+    "stats": {
+      "strength": 4,
+      "speed": 3,
+      "intelligence": 7,
+      "durability": 6,
+      "energy": 5,
+      "fighting": 3
+    },
+    "color": "#9333EA",
+    "imageUrl": "/characters/mister-sinister.webp"
+  },
+  {
+    "id": "shang-chi-kunlun",
+    "name": "Shang-Chi",
+    "alias": "Master of the Ten Rings",
+    "regionId": "kun-lun",
+    "affiliation": "Lowest Caste",
+    "powers": [
+      "Chi Mastery",
+      "Unarmed Perfection",
+      "Ten Rings Techniques"
+    ],
+    "bio": "Exiled to the misty mountain monasteries of K'un-Lun, Shang-Chi walks the path of discipline among rival martial-arts schools. When the Thirteen Chambers tournament threatens to crown a tyrant, he steps into the ring to unite the outcast clans.",
+    "firstAppearance": "Master of Kung Fu #1 (2015)",
+    "stats": {
+      "strength": 3,
+      "speed": 5,
+      "intelligence": 4,
+      "durability": 4,
+      "energy": 4,
+      "fighting": 7
+    },
+    "color": "#F59E0B",
+    "imageUrl": "/characters/shang-chi-kunlun.webp"
+  },
+  {
+    "id": "rescue-yinsen",
+    "name": "Ho Yinsen / Toni Ho",
+    "alias": "Iron Knight of Yinsen City",
+    "regionId": "yinsen-city",
+    "affiliation": "Sons of Yinsen",
+    "powers": [
+      "Magnetic Armor",
+      "Arc-Reactor Engineering",
+      "Defensive Forcefields"
+    ],
+    "bio": "In a gleaming coastal metropolis built on peaceful innovation rather than weapons of war, the Sons of Yinsen uphold a legacy of compassion. Armed with sleek rescue armor, Toni Ho defends her city's ideals against encroaching warlords.",
+    "firstAppearance": "Armor Wars #1 (2015)",
+    "stats": {
+      "strength": 4,
+      "speed": 4,
+      "intelligence": 6,
+      "durability": 5,
+      "energy": 5,
+      "fighting": 3
+    },
+    "color": "#06B6D4",
+    "imageUrl": "/characters/rescue-yinsen.webp"
+  },
+  {
+    "id": "arkon-weirdworld",
+    "name": "Arkon",
+    "alias": "Lord of Polemachus",
+    "regionId": "weirdworld",
+    "affiliation": "Weirdworld Wanderers",
+    "powers": [
+      "Lightning Bolts",
+      "Barbaric Strength",
+      "Dimensional Navigation"
+    ],
+    "bio": "Stranded on the floating crystal islands and acid seas of Weirdworld, the warrior-king Arkon fights endlessly across surreal landscapes. Guided only by fading memories of his lost home, he battles dragon-riding wizards and swamp queens in search of a way back.",
+    "firstAppearance": "Weirdworld #1 (2015)",
+    "stats": {
+      "strength": 5,
+      "speed": 4,
+      "intelligence": 3,
+      "durability": 5,
+      "energy": 4,
+      "fighting": 6
+    },
+    "color": "#EC4899",
+    "imageUrl": "/characters/arkon-weirdworld.webp"
+  },
+  {
+    "id": "magik-limbo",
+    "name": "Illyana Rasputin",
+    "alias": "Darkchylde of Limbo",
+    "regionId": "limbo",
+    "affiliation": "X-Men of Limbo",
+    "powers": [
+      "Stepping Discs",
+      "Soulsword",
+      "Eldritch Sorcery"
+    ],
+    "bio": "Caught in a domain where demonic hordes spill from volcanic rifts every year, Illyana wields the glowing Soulsword as both protector and reluctant queen of the damned. Her teleportation discs are the only lifeline for the mutants trapped inside Limbo's Inferno.",
+    "firstAppearance": "Inferno #1 (2015)",
+    "stats": {
+      "strength": 3,
+      "speed": 4,
+      "intelligence": 4,
+      "durability": 4,
+      "energy": 6,
+      "fighting": 5
+    },
+    "color": "#F97316",
+    "imageUrl": "/characters/magik-limbo.webp"
+  },
+  {
+    "id": "star-lord-xandar",
+    "name": "Peter Quill",
+    "alias": "Star-Lord (Life Raft)",
+    "regionId": "new-xandar",
+    "affiliation": "Guardians of Nowhere",
+    "powers": [
+      "Element Gun",
+      "Jet Boots",
+      "Cosmic Piloting",
+      "Quick-Draw Marksman"
+    ],
+    "bio": "A rogue survivor of the dead universe who crash-landed onto Battleworld's fractured patchwork. Navigating the cosmic borderlands near New Xandar and Knowhere, Quill relies on charm, blaster fire, and sheer luck to outrun Doom's Thor Corps.",
+    "firstAppearance": "Secret Wars #1 (2015)",
+    "stats": {
+      "strength": 2,
+      "speed": 3,
+      "intelligence": 4,
+      "durability": 3,
+      "energy": 4,
+      "fighting": 4
+    },
+    "color": "#0EA5E9",
+    "imageUrl": "/characters/star-lord-xandar.webp"
+  },
+  {
+    "id": "armin-zola-hydra",
+    "name": "Arnim Zola",
+    "alias": "Supreme Hydra Regent",
+    "regionId": "hydra-empire",
+    "affiliation": "The Hydra Empire",
+    "powers": [
+      "Biomechanical Body",
+      "Mind Transfer",
+      "Mass Cloning"
+    ],
+    "bio": "Projecting his sneering face from a chest-mounted monitor, Arnim Zola commands the regimented war-factories of the Hydra Empire. His domain is a cold, mechanized fortress dedicated to conquest, propaganda, and the silent undermining of Doom's peace.",
+    "firstAppearance": "Hail Hydra #1 (2015)",
+    "stats": {
+      "strength": 4,
+      "speed": 2,
+      "intelligence": 6,
+      "durability": 5,
+      "energy": 4,
+      "fighting": 3
+    },
+    "color": "#16A34A",
+    "imageUrl": "/characters/armin-zola-hydra.webp"
+  },
+  {
+    "id": "magneto-monarchy",
+    "name": "Erik Lehnsherr",
+    "alias": "King Magnus",
+    "regionId": "monarchy-of-m",
+    "affiliation": "House of M",
+    "powers": [
+      "Absolute Electromagnetism",
+      "Metallic Flight",
+      "Force Shields"
+    ],
+    "bio": "Crowned sovereign of the Monarchy of M, King Magnus presides over a mutant aristocracy where humans are a dwindling underclass. Though his gilded palace projects stability, internal family rivalries and underground insurgencies threaten to shatter his throne.",
+    "firstAppearance": "House of M #1 (2015)",
+    "stats": {
+      "strength": 2,
+      "speed": 4,
+      "intelligence": 6,
+      "durability": 4,
+      "energy": 7,
+      "fighting": 4
+    },
+    "color": "#991B1B",
+    "imageUrl": "/characters/magneto-monarchy.webp"
+  },
+  {
+    "id": "iron-baron-technopolis",
+    "name": "Tony Stark",
+    "alias": "Baron Stark of Technopolis",
+    "regionId": "technopolis",
+    "affiliation": "Stark Industries",
+    "powers": [
+      "Life-Sustaining Armor",
+      "Cybernetic Surveillance",
+      "Genius Inventor"
+    ],
+    "bio": "In a neon-lit domain afflicted by an airborne techno-plague, every citizen must wear armored suits just to breathe. Baron Stark rules from his high-tech spire, locking horns with his rival Arno while Sheriff Rhodes patrols the skies.",
+    "firstAppearance": "Armor Wars #1 (2015)",
+    "stats": {
+      "strength": 5,
+      "speed": 5,
+      "intelligence": 7,
+      "durability": 5,
+      "energy": 6,
+      "fighting": 4
+    },
+    "color": "#38BDF8",
+    "imageUrl": "/characters/iron-baron-technopolis.webp"
+  },
+  {
+    "id": "spider-man-noir",
+    "name": "Peter Parker",
+    "alias": "Spider-Man Noir",
+    "regionId": "timely",
+    "affiliation": "Timely Vigilantes",
+    "powers": [
+      "Organic Webbing",
+      "Shadow Stealth",
+      "Enhanced Reflexes"
+    ],
+    "bio": "A trench-coated detective stalking the rain-slicked cobblestones of Timely, where 1930s mobsters and corrupt industrialists hold sway. Operating out of smoky alleys, he uncovers conspiracies that link local street crime to the highest spires of Doomstadt.",
+    "firstAppearance": "Spider-Verse #1 (2015)",
+    "stats": {
+      "strength": 4,
+      "speed": 4,
+      "intelligence": 4,
+      "durability": 3,
+      "energy": 1,
+      "fighting": 5
+    },
+    "color": "#64748B",
+    "imageUrl": "/characters/spider-man-noir.webp"
+  },
+  {
+    "id": "judge-dredd-mondo",
+    "name": "Boss Cage",
+    "alias": "Big Boss of Mondo City",
+    "regionId": "mondo-city",
+    "affiliation": "Mondo Enforcers",
+    "powers": [
+      "Steel-Hard Skin",
+      "Heavy Cyber-Armament",
+      "Street Command"
+    ],
+    "bio": "In the towering megablocks of Mondo City, law is enforced by armored marshals and brutal syndicate bosses alike. Boss Cage keeps order in the lower sectors through sheer unstoppable bulk and an iron-fisted code.",
+    "firstAppearance": "Secret Wars Journal #1 (2015)",
+    "stats": {
+      "strength": 6,
+      "speed": 3,
+      "intelligence": 3,
+      "durability": 6,
+      "energy": 1,
+      "fighting": 5
+    },
+    "color": "#F97316",
+    "imageUrl": "/characters/judge-dredd-mondo.webp"
+  },
+  {
+    "id": "moon-knight-egyptia",
+    "name": "Marc Spector",
+    "alias": "Fist of Khonshu",
+    "regionId": "egyptia",
+    "affiliation": "Lunar Rebels",
+    "powers": [
+      "Moon-Tied Strength",
+      "Crescent Darts",
+      "Mystic Resilience"
+    ],
+    "bio": "Beneath the towering pyramids of Egyptia, where Pharaoh Khonshu's priests command armies of mummies and mutants, Marc Spector wages a silent war of liberation. Clad in gleaming silver-white wraps, he strikes from the desert shadows.",
+    "firstAppearance": "Secret Wars Journal #1 (2015)",
+    "stats": {
+      "strength": 4,
+      "speed": 4,
+      "intelligence": 4,
+      "durability": 4,
+      "energy": 2,
+      "fighting": 6
+    },
+    "color": "#E2E8F0",
+    "imageUrl": "/characters/moon-knight-egyptia.webp"
+  },
+  {
+    "id": "red-wolf-valley",
+    "name": "Red Wolf",
+    "alias": "Sheriff of Timely / Valley",
+    "regionId": "valley-of-doom",
+    "affiliation": "Frontier Peacekeepers",
+    "powers": [
+      "Master Tracker",
+      "Expert Marksman",
+      "Peak Conditioning"
+    ],
+    "bio": "Riding across the red-rock mesas of the Valley of Doom, Red Wolf defends frontier towns from outlaw gangs and corrupt rail barons. With a steady aim and an unbreakable sense of justice, he stands tall in a lawless land.",
+    "firstAppearance": "1872 #1 (2015)",
+    "stats": {
+      "strength": 3,
+      "speed": 3,
+      "intelligence": 4,
+      "durability": 3,
+      "energy": 1,
+      "fighting": 6
+    },
+    "color": "#D97706",
+    "imageUrl": "/characters/red-wolf-valley.webp"
+  },
+  {
+    "id": "sentinel-master-mold",
+    "name": "Master Mold",
+    "alias": "Prime Directive Core",
+    "regionId": "sentinel-territories",
+    "affiliation": "Sentinel Collective",
+    "powers": [
+      "Adaptive Lasers",
+      "Mutant Detection",
+      "Factory Swarm Control"
+    ],
+    "bio": "Buried beneath the arctic permafrost of the Sentinel Territories, this colossal robotic foundry endlessly manufactures hunter-killer Sentinels. Its cold logic treats every living anomaly on Battleworld as a target for containment.",
+    "firstAppearance": "Years of Future Past #1 (2015)",
+    "stats": {
+      "strength": 7,
+      "speed": 2,
+      "intelligence": 5,
+      "durability": 7,
+      "energy": 6,
+      "fighting": 3
+    },
+    "color": "#A855F7",
+    "imageUrl": "/characters/sentinel-master-mold.webp"
+  }
+]

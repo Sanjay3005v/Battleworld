@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --doom-black: #06070b;
+    --doom-green: #2e8b57;
+    --doom-gold: #d4af37;
+    --doom-red: #dc2626;
+    --doom-blue: #2563eb;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--doom-black);
+    color: #f1f5f9;
+  }
+}
+
+.font-comic {
+  font-family: 'Bangers', cursive;
+  letter-spacing: 0.05em;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Comic halftone dot pattern overlay */
+.halftone-bg {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1.25px, transparent 1.25px);
+  background-size: 10px 10px;
+}
+
+.halftone-dark {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.45) 1.5px, transparent 1.5px);
+  background-size: 8px 8px;
+}
+
+/* Comic panel border with hard offset shadow */
+.comic-panel {
+  border: 2.5px solid #d4af37;
+  box-shadow: 4px 4px 0px #000000, 0 0 24px rgba(46, 139, 87, 0.18);
+}
+
+.comic-panel-green {
+  border: 2.5px solid #2e8b57;
+  box-shadow: 4px 4px 0px #000000, 0 0 20px rgba(46, 139, 87, 0.25);
+}
+
+.comic-btn {
+  border: 2px solid #000000;
+  box-shadow: 3px 3px 0px #000000;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.comic-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.comic-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #000000;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(6, 7, 11, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.45);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.8);
+}
